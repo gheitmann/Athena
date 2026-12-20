@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>30</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>[facadeview.list|facadeview.filmstrip|facadeview.coverflow]</allowoverlay>
+  <define>#header.label:666</define>
+  <define>#header.hover:hover_my radio.png</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>background_02.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+
+	<control>
+		  <description>Backdrop Overlay - thumbs View</description>
+          <type>image</type>
+          <id>0</id>
+          <posX>40</posX>
+          <posY>135</posY>
+          <width>1832</width>
+          <height>943</height>
+          <texture>0011.png</texture>
+		  <visible>!control.isvisible(604)</visible>
+		</control>
+		
+		
+		<control>
+		  <description>Current window</description>
+		  <type>label</type>
+		  <id>16</id>
+		  <posX>1810</posX>
+		  <posY>33</posY>
+		  <align>right</align>
+		  <width>1800</width>
+		  <font>fontL</font>		  
+		  <label>#(iif(and(neq(L(102012), #currentmodule), neq(L(102002), #currentmodule), neq(L(100100), #currentmodule), neq(L(102015), #currentmodule)), #currentmodule, ' '))</label>
+		  <textcolor>eaeaea</textcolor>		  
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+		  <description>Date / Time</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>1810</posX>
+		  <posY>113</posY>
+		  <label>#time #date #itemcount Files</label>
+		  <align>right</align>
+		  <font>fontL2</font>
+		  <textcolor>eaeaea</textcolor>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>45</buttonwidth>
+      <buttonheight>525</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>Action_nofocus.png</textureNoFocus>
+      <width>852</width>
+      <height>1350</height>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <width>1920</width>
+        <height>1080</height>
+        <texture>black.png</texture>
+        <colordiffuse>201e90ff</colordiffuse>
+      </control>
+      <control>
+        <type>image</type>
+        <posX>39</posX>
+        <posY>117</posY>
+        <width>480</width>
+        <height>886</height>
+        <texture>Backslide.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="70" start="-450,0" reversible="false">visible</animation>
+        <animation effect="slide" time="70" end="-450,0" reversible="false">hidden</animation>
+      </control>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+        <animation effect="slide" time="70" start="-450,0" reversible="false">visible</animation>
+        <animation effect="slide" time="70" end="-450,0" reversible="false">hidden</animation>
+        <posX>75</posX>
+        <posY>181</posY>
+        <layout>StackLayout</layout>
+        <visible>!Control.HasFocus(50)</visible>
+        <control>
+          <description>View-As</description>
+          <type>menubutton</type>
+          <id>2</id>
+          <label></label>
+          <onright>50</onright>
+          <onup>17</onup>
+          <ondown>3</ondown>
+          <mode>dialoglist</mode>
+          <dialogTitle>792</dialogTitle>
+          <valueTextInButton>yes</valueTextInButton>
+          <valuePrefixText>95</valuePrefixText>
+        </control>
+        <control>
+          <description>Sort</description>
+          <type>sortbutton</type>
+          <id>3</id>
+          <onup>2</onup>
+          <ondown>6</ondown>
+          <onright>50</onright>
+        </control>
+        <control>
+          <description>Previous</description>
+          <type>button</type>
+          <id>6</id>
+          <label>210</label>
+          <onright>50</onright>
+          <onup>3</onup>
+          <ondown>7</ondown>
+          <action>15</action>
+        </control>
+        <control>
+          <description>Next</description>
+          <type>button</type>
+          <id>7</id>
+          <label>209</label>
+          <onup>6</onup>
+          <ondown>8</ondown>
+          <onright>50</onright>
+          <action>14</action>
+        </control>
+        <control>
+          <description>Radio Guide</description>
+          <type>button</type>
+          <id>8</id>
+          <label>533</label>
+          <onright>50</onright>
+          <onup>7</onup>
+          <ondown>9</ondown>
+          <hyperlink>762</hyperlink>
+        </control>
+        <control>
+          <description>Recorded Radio</description>
+          <type>button</type>
+          <id>9</id>
+          <label>914</label>
+          <onright>50</onright>
+          <onup>8</onup>
+          <ondown>10</ondown>
+          <hyperlink>763</hyperlink>
+        </control>
+        <control>
+          <description>Radio Search</description>
+          <type>button</type>
+          <id>10</id>
+          <label>137</label>
+          <onright>50</onright>
+          <onup>9</onup>
+          <ondown>2</ondown>
+          <hyperlink>8900</hyperlink>
+        </control>
+      </control>
+    </control>
+    <import>common.facade.music.xml</import>
+	
+	<control>
+      <description>list_back</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>255</posY>
+      <width>902</width>
+      <height>655</height>
+      <texture>music_bk.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.HasFocus(50)+control.hasthumb(500)]+!control.isvisible(604)</visible>
+	  <colordiffuse>ffffffff</colordiffuse>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+
+	<control>
+      <id>1</id>
+      <type>image</type>
+      <posX>550</posX>
+      <posY>280</posY>
+      <width>625</width>
+      <height>603</height>
+      <texture>cdfx.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.HasFocus(50)+control.hasthumb(500)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+	  <colordiffuse>ffffffff</colordiffuse>
+    </control>
+	
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>310</posX>
+      <posY>255</posY>
+      <width>642</width>
+      <height>652</height>
+      <texture>largeart_shadow.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.HasFocus(50)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+    </control>
+	
+	<control>
+      <id>1</id>
+      <type>image</type>
+      <posX>310</posX>
+      <posY>265</posY>
+      <width>630</width>
+      <height>632</height>
+      <texture>missing_Coverart.png</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.HasFocus(50)+!control.hasthumb(500)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+    </control>
+	
+    <control>
+      <id>500</id>
+      <type>image</type>
+      <posX>310</posX>
+      <posY>265</posY>
+      <width>630</width>
+      <height>632</height>
+      <texture>#selectedthumb</texture>
+      <visible>[facadeview.list|facadeview.album]+[Control.HasFocus(50)]</visible>
+      <animation effect="fade" time="70" reversible="false">visible</animation>
+    </control>
+  </controls>
+</window>
+

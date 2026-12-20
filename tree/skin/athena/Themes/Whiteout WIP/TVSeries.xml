@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9811</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#useSelectedFanart:No</define>
+  <controls>
+		<import>TVSeries.Dummy.xml</import>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+	  <posX>0</posX>
+      <posY>0</posY>
+      <texture>background_02.jpg</texture>
+      <width>1920</width>
+      <height>1080</height>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+	
+		<control>
+      <description>Fanart Background #1</description>
+      <type>image</type>
+      <id>524</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#TVSeries.Fanart.1</texture>
+	  <colordiffuse>12ffffff</colordiffuse>
+      <animation effect="fade" time="300">visible</animation>
+      <animation effect="fade" time="300" delay="300">hidden</animation>
+    </control>
+    <control>
+      <description>Fanart Background #2</description>
+      <type>image</type>
+      <id>525</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#TVSeries.Fanart.2</texture>
+	  <colordiffuse>12ffffff</colordiffuse>
+      <animation effect="fade" time="300">visible</animation>
+      <animation effect="fade" time="300" delay="300">hidden</animation>
+    </control>
+	
+   
+	<!-- Added control for movie title in filmstrip view -->
+	<control>
+		  <description>series title</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>0</posX>
+		  <posY>930</posY>
+		  <width>1920</width>
+		  <font>font13</font>
+          <align>center</align>		  
+		  <label>#TVSeries.Title</label>
+		  <textcolor>ff555555</textcolor>		  
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		  <visible>facadeview.filmstrip</visible>
+		</control>
+		<!--
+    <control>
+      <type>label</type>
+      <id>1</id>
+      <posX>1866</posX>
+      <posY>45</posY>
+      <label>#currentmodule | #TVSeries.SimpleCurrentView</label>
+      <font>font17</font>
+      <align>right</align>
+      <textcolor>ff444444</textcolor>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1866</posX>
+      <posY>18</posY>
+      <label>#selectedindex/#itemcount</label>
+      <align>right</align>
+      <textcolor>ff444444</textcolor>
+      <font>font10</font>
+      <visible>string.equals(#selectedindex)+string.equals(#itemcount)</visible>
+    </control>
+-->
+    <!--<import>common.time.xml</import>-->
+    
+    <!--<control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>142</posY>
+      <width>1920</width>
+      <label>#TVSeries.Title</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>ffffffff</textcolor>
+    </control>-->
+    <!--<control>
+      <description>Overlay text right</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1065</posX>
+      <posY>234</posY>
+      <width>825</width>
+      <height>699</height>
+      <texture mask="picturethumbmask.png">black.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>[facadeview.list|facadeview.largeicons]</visible>
+    </control>-->
+		<!--
+		**//// Series and Season View ////**
+		-->
+    <!--<control>
+			<description>Series Rating</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>1095</posX>
+      <posY>247</posY>
+      <width>453</width>
+      <height>55</height>
+      <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#TVSeries.Series.Rating</percentage>
+      <visible>[facadeview.list|facadeview.largeicons]+[control.isvisible(1237)|control.isvisible(1238)]</visible>
+    </control>
+    <control>
+      <description>Series Text Rating/Votes Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1380</posX>
+      <posY>241</posY>
+      <label>#TVSeries.Series.DataPanelLine41Value #(string.format('({0} {1}{2})',L(205),'#TVSeries.Series.RatingCount',iif(eq(#TVSeries.Series.myRating,''),'',', #TVSeries.Translation.Rated.Label: #TVSeries.Series.myRating')))</label>
+			<width>480</width>
+      <font>font11</font>
+      <align>left</align>
+      <textcolor>ff666666</textcolor>
+      <visible>[facadeview.list|facadeview.largeicons]+[control.isvisible(1237)|control.isvisible(1238)]+!string.equals(#TVSeries.Series.RatingCount,0)</visible>
+    </control>-->
+	
+	<control>
+      <description>focus btn</description>
+      <type>button</type>
+      <id>6000</id>
+      <label></label>
+      <onup>50</onup>
+      <ondown>6000</ondown>
+      <onright>6000</onright>
+      <onleft>50</onleft>
+      <posX>380</posX>
+      <posY>415</posY>
+      <width>350</width>
+      <height>350</height>
+      <textcolor>ffffffff</textcolor>
+      <font>font11</font>
+      <textYOff>0</textYOff>
+      <textXOff>0</textXOff>
+      <textalign>center</textalign>
+      <textcolorNoFocus>5fffffff</textcolorNoFocus>
+	  <textureFocus></textureFocus>
+	  <textureNoFocus></textureNoFocus>
+      <visible allowhiddenfocus="true">control.hasfocus(6000)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+	  <animation effect="zoom" end="105,105" center="0,0" time="200">Focus</animation>
+		<animation effect="zoom" end="95,95" center="0,0" time="200">UnFocus</animation>
+    </control>
+
+		<control>
+      <description>BG</description>
+      <type>image</type>
+      <id>0</id>
+	  <posX>25</posX>
+      <posY>690</posY>
+      <texture>#TVSeries.ClearLogo\#(string.rtrim(#TVSeries.Series.ID)).png</texture>
+      <width>400</width>
+      <height>155</height>
+	  <animation effect="rotate" delay="0" end="90" time="0" loop="false" condition="true">Conditional</animation>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="100">Hidden</animation>
+	  <animation effect="slide" end="0,-750" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="0,100" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <visible>[facadeview.list]+[control.isvisible(1237)|control.isvisible(1238)+!control.isvisible(1239)]</visible>
+    </control>
+
+	
+	<control Style="BasicHomeFade">
+        <description>shadows</description>
+        <type>image</type>
+        <id>0</id>
+		<posX>250</posX>
+        <posY>1020</posY>
+		<height>29</height>
+		<width>762</width>
+		<texture>art_shad.png</texture>
+		<visible>[facadeview.list]+[control.isvisible(1237)|control.isvisible(1238)|control.isvisible(1239)]</visible>
+		<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="100">Hidden</animation>
+	  <animation effect="slide" end="-750,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="100,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+      </control>
+	  
+	  <control>
+      <description>Cover Art shadow</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>307</posX>
+      <posY>170</posY>
+      <width>621</width>
+      <height>852</height>
+      <texture>shadow.png</texture>
+      <visible>[facadeview.list]+[control.isvisible(1237)|control.isvisible(1238)|control.isvisible(1239)]</visible>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="100">Hidden</animation>
+	  <animation effect="slide" end="-750,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="100,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+    </control>
+	
+    <control>
+      <description>Series Default image</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>340</posX>
+      <posY>206</posY>
+      <width>554</width>
+      <height>780</height>
+      <texture mask="0014_mask.png">missing_Coverart_video.png</texture>
+      <visible>[facadeview.list]+!control.hasthumb(500)+[control.isvisible(1237)|control.isvisible(1238)|control.isvisible(1239)]</visible>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="100">Hidden</animation>
+	  <animation effect="slide" end="-750,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="100,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+    </control>
+
+    <control>
+      <description>Series Poster</description>
+      <id>500</id>
+      <type>image</type>
+      <posX>340</posX>
+      <posY>206</posY>
+      <width>554</width>
+      <height>780</height>
+      <texture mask="0014_mask.png">#TVSeries.SeriesPoster</texture>
+      <visible>[facadeview.list]+[control.isvisible(1237)|control.isvisible(1238)|control.isvisible(1239)]</visible>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="100">Hidden</animation>
+	  <animation effect="slide" end="-750,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="100,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+    </control>
+	
+	<control>
+      <description>Series Poster</description>
+      <id>529</id>
+      <type>image</type>
+      <posX>340</posX>
+      <posY>206</posY>
+      <width>554</width>
+      <height>780</height>
+      <texture mask="0014_mask.png">#TVSeries.SeasonPoster</texture>
+      <visible>[facadeview.list]+[control.isvisible(1237)|control.isvisible(1238)|control.isvisible(1239)]</visible>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="100">Hidden</animation>
+	  <animation effect="slide" end="-750,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="100,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+    </control>
+	
+	
+	<!--
+    <control>
+      <description>New Series Indicator</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>297</posX>
+      <posY>535</posY>
+      <width>100</width>
+      <height>112</height>
+	  <align>right</align>
+      <texture>tvseries_newlabel.png</texture>
+      <visible>[facadeview.list]+string.equals(#TVSeries.Series.HasNewEpisodes,1)+[control.isvisible(1237)|control.isvisible(1238)]</visible>
+    </control>
+	-->
+
+	<control>
+      <description>group element</description>
+      <type>group</type>
+      <posX>1160</posX>
+      <posY>230</posY>
+	  <layout>StackLayout(15, Vertical, true)</layout>
+	  <animation effect="slide" start="550,0" end="550,0" time="150" condition="control.hasfocus(50)">Conditional</animation>
+	  <animation effect="slide" end="-600,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="50,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  
+	<control Style="NoShadow">
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>880</posX>
+      <posY>630</posY>
+	  <textalign>left</textalign>
+      <width>700</width>
+      <height>50</height>
+      <textcolor>ff555555</textcolor>
+      <font>fontL1</font>
+      <label>#TVSeries.Title</label>
+      <visible>[facadeview.list]+!control.isvisible(1239)</visible>	  
+    </control>
+
+	<control Style="NoShadow">
+      <description>Plot value</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>880</posX>
+      <posY>700</posY>
+	  <textalign>left</textalign>
+      <width>700</width>
+      <height>685</height>
+      <textcolor>ff555555</textcolor>
+      <font>font12</font>
+      <label>#TVSeries.Description</label>
+      <visible>[facadeview.list]+!control.isvisible(1239)</visible>
+    </control>
+	</control>
+	
+	<import>TVSeries.HiddenMenu.xml</import>
+    <import>TVSeries.Facade.xml</import>
+	
+	<control>
+		  <description>Date / Time</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>1850</posX>
+		  <posY>113</posY>
+		  <label>#time #date | #TVSeries.SeriesCount Series</label>
+		  <align>right</align>
+		  <font>fontL2</font>
+		  <textcolor>ffffffff</textcolor>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		  <visible>!control.isvisible(1239)</visible>
+		</control>
+		
+		<control>
+		  <description>Date / Time</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>1850</posX>
+		  <posY>113</posY>
+		  <label>#time #date</label>
+		  <align>right</align>
+		  <font>fontL2</font>
+		  <textcolor>ffffffff</textcolor>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		  <visible>control.isvisible(1239)</visible>
+		</control>
+		
+		<control>
+		  <description>Current Category</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>1850</posX>
+		  <posY>33</posY>
+		  <align>right</align>
+		  <width>1800</width>
+		  <font>fontL</font>		  
+		  <label>TVSeries</label>
+		  <textcolor>ffffffff</textcolor>		  
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+	<!-- REF |facadeview.largeicons -->
+	
+	<!--Coverflow episode count-->
+	
+	<control Style="NoShadow">
+      <description>episode count coverflow</description>
+      <type>textbox</type>
+      <id>1</id>
+      <posX>-15</posX>
+      <posY>920</posY>
+      <width>1920</width>
+      <height>495</height>
+	  <textalign>center</textalign>
+      <label>#TVSeries.Title</label>
+      <font>fontL2</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>facadeview.coverflow+!control.isvisible(1238)</visible>
+    </control>
+	
+	<control Style="NoShadow">
+      <description>Runtime plus Episode Audio Video Details txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>200</posX>
+      <posY>930</posY>
+	  <height>35</height>
+      <label>#TVSeries.Episode.PrettyLocalPlaytime</label>
+      <font>fontL2</font>
+      <textalign>right</textalign>
+      <textcolor>ff555555</textcolor>
+      <visible>facadeview.list+control.isvisible(1239)+!string.equals(#TVSeries.Episode.EpisodeFilename,)</visible>
+	   <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="100">Hidden</animation>
+	  <animation effect="slide" end="-750,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="100,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+    </control>
+	
+    
+		<!--
+		**//// Episode View ////**
+		-->
+		
+		<control>
+      <description>group element</description>
+      <type>group</type>
+      <posX>1160</posX>
+      <posY>230</posY>
+	  <layout>StackLayout(15, Vertical, true)</layout>
+	  <animation effect="slide" start="550,0" end="550,0" time="150" condition="control.hasfocus(50)">Conditional</animation>
+	  <animation effect="slide" end="-600,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="50,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  
+	 <control Style="NoShadow">
+      <description>Plot value</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>880</posX>
+      <posY>630</posY>
+	  <textalign>left</textalign>
+      <width>700</width>
+      <height>55</height>
+      <textcolor>ff555555</textcolor>
+      <font>fontL1</font>
+      <label>#TVSeries.Title</label>
+      <visible>facadeview.list+control.isvisible(1239)+!string.equals(#TVSeries.Episode.EpisodeFilename,)</visible>
+    </control>
+	
+	<control>
+	  <description>Episode Rating</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>780</posX>
+      <posY>635</posY>
+      <width>453</width>
+      <height>35</height>
+      <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#TVSeries.Episode.Rating</percentage>
+      <visible>facadeview.list+control.isvisible(1239)</visible>
+    </control>
+	
+	<control Style="NoShadow">
+      <description>Plot value</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>880</posX>
+      <posY>700</posY>
+	  <textalign>left</textalign>
+      <width>700</width>
+      <height>385</height>
+      <textcolor>ff555555</textcolor>
+      <font>font12</font>
+      <label>#TVSeries.Description</label>
+      <visible>facadeview.list+control.isvisible(1239)+!string.equals(#TVSeries.Episode.EpisodeFilename,)</visible>
+    </control>
+	
+	<control>
+      <description>DUMMY SPACE</description>
+      <type>label</type>
+      <id>1</id>
+	  <height>15</height>
+      <label></label>
+      <visible>facadeview.list+control.isvisible(1239)</visible>
+    </control>
+
+	<control>
+      <description>Episode Guest Stars txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>800</posX>
+      <posY>710</posY>
+	  <height>35</height>
+      <label>#TVSeries.Translation.GuestStars.Label:</label>
+      <font>fontL2</font>
+      <align>left</align>
+      <textcolor>ff555555</textcolor>
+      <visible>facadeview.list+control.isvisible(1239)</visible>
+    </control>
+    <control Style="NoShadow">
+      <description>Episode Guest Stars value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>800</posX>
+      <posY>750</posY>
+      <width>450</width>
+	  <align>left</align>
+	  <height>35</height>
+      <label>#(iif(eq(#TVSeries.Episode.GuestStars,''),'N/A','#TVSeries.Episode.GuestStars'))</label>
+      <font>font11</font>
+      <textcolor>ff555555</textcolor>
+      <visible>facadeview.list+control.isvisible(1239)</visible>
+    </control>
+		<control Style="NoShadow">
+      <description>Episode Directors txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>800</posX>
+      <posY>790</posY>
+      <label>#TVSeries.Translation.Directors.Label:</label>
+      <font>fontL2</font>
+      <align>left</align>
+	  <height>35</height>
+      <textcolor>ff555555</textcolor>
+      <visible>facadeview.list+control.isvisible(1239)</visible>
+    </control>
+    <control Style="NoShadow">
+      <description>Episode Directors value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>800</posX>
+      <posY>830</posY>
+      <label>#(iif(eq(#TVSeries.Episode.Director,''),'N/A','#TVSeries.Episode.Director'))</label>
+      <font>font11</font>
+      <width>450</width>
+	  <align>left</align>
+	  <height>35</height>
+      <textcolor>ff555555</textcolor>
+      <visible>facadeview.list+control.isvisible(1239)</visible>
+    </control>
+	
+	
+	</control>
+	<!--
+		<control Style="NoShadow">
+      <description>Episode Logos</description>
+      <type>image</type>
+      <id>66</id>
+      <posX>150</posX>
+      <posY>1030</posY>
+      <width>1290</width>
+      <height>48</height>
+      <texture>#TVSeries.Logos</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <spaceBetweenItems>0</spaceBetweenItems>
+      <visible>[facadeview.list|facadeview.largeicons]</visible>
+    </control>
+	-->
+		<control>
+      <description>Import Animation</description>
+      <type>animation</type>
+      <id>51</id>
+			<posX>888</posX>
+			<posY>468</posY>
+			<width>144</width>
+			<height>144</height>      
+      <textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+			<Duration>0:0:01.5</Duration>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+	<import>TVSeries.overlay.xml</import>
+  </controls>
+</window>

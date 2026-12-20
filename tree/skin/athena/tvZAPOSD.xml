@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3007</id>
+  <defaultcontrol>213</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>900</posY>
+      <height>185</height>
+      <width>1920</width>
+      <texture>osblack.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+    <control>
+      <description>Time Info</description>
+      <type>label</type>
+      <id>100</id>
+      <posX>3178</posX>
+      <posY>889</posY>
+    </control>
+    <control>
+      <description>Time Info</description>
+      <type>label</type>
+      <id>110</id>
+      <posX>1880</posX>
+      <posY>1000</posY>
+      <label>#time</label>
+      <align>right</align>
+      <font>fontL1</font>
+      <textcolor>eaeaea</textcolor>
+    </control>
+    <control>
+      <type>image</type>
+      <id>10</id>
+      <posX>30</posX>
+      <posY>860</posY>
+      <width>160</width>
+      <height>250</height>
+      <texture>#TV.View.thumb</texture>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <description>Current channel</description>
+      <type>label</type>
+      <id>35</id>
+      <posX>280</posX>
+      <posY>920</posY>
+      <width>1108</width>
+      <label>#TV.View.channel  |  #TV.View.title</label>
+      <align>left</align>
+      <font>fontL2</font>
+      <textcolor>eaeaea</textcolor>
+    </control>
+    <control>
+      <type>image</type>
+      <description>progressbar bg</description>
+      <id>1</id>
+      <posX>328</posX>
+      <posY>988</posY>
+      <width>1111</width>
+      <height>31</height>
+      <texture></texture>
+    </control>
+    <control>
+      <description>progress bar</description>
+      <type>progress</type>
+      <id>20</id>
+      <posX>0</posX>
+      <posY>1070</posY>
+      <width>1920</width>
+      <height>17</height>
+      <height>17</height>
+      <offset>0</offset>
+      <innerheight>17</innerheight>
+      <lefttexture></lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture></righttexture>
+      <label>#TV.View.Percentage</label>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <description>Start Time Info</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>280</posX>
+      <posY>975</posY>
+      <label>#TV.View.start</label>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+    </control>
+    <control>
+      <description>On tv NOW</description>
+      <id>36</id>
+      <type>textbox</type>
+      <posX>410</posX>
+      <posY>975</posY>
+      <width>1078</width>
+      <height>43</height>
+      <label>#TV.View.title</label>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+    </control>
+    <control>
+      <description>End Time Info</description>
+      <type>label</type>
+      <id>102</id>
+      <posX>280</posX>
+      <posY>1020</posY>
+      <label>#TV.View.Stop</label>
+      <align>left</align>
+      <textcolor>eaeaea</textcolor>
+      <font>font11</font>
+    </control>
+    <control>
+      <description>On tv NEXT</description>
+      <id>37</id>
+      <type>textbox</type>
+      <posX>410</posX>
+      <posY>1020</posY>
+      <height>43</height>
+      <width>1483</width>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+    </control>
+    <control>
+      <description>rec logo</description>
+      <type>image</type>
+      <id>39</id>
+      <posX>1678</posX>
+      <posY>852</posY>
+      <width>73</width>
+      <height>73</height>
+      <texture>recording.png</texture>
+      <animation effect="zoom" start="100,100" end="110,110" time="500" condition="true" pulse="true">conditional</animation>
+    </control>
+    <control>
+      <description>Zap to channel no</description>
+      <type>label</type>
+      <id>38</id>
+      <posX>73</posX>
+      <posY>43</posY>
+      <label>-</label>
+      <align>left</align>
+      <font>fontL2</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>yes</visible>
+      <animation effect="zoom" start="100,100" end="160,160" time="10">visiblechange</animation>
+    </control>
+  </controls>
+</window>

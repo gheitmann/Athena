@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3003</id>
+  <defaultcontrol>213</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#currentplaytime:#TV.View.start</define>
+  <define>#currentremaining:#TV.View.stop</define>
+  
+  <controls>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>900</posY>
+      <height>185</height>
+      <width>1920</width>
+      <texture>osblack.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+
+    <control>
+      <description>Time Info</description>
+      <type>label</type>
+      <id>110</id>
+      <posX>1880</posX>
+      <posY>1000</posY>
+      <label>#time</label>
+      <align>right</align>
+      <font>fontL1</font>
+      <textcolor>eaeaea</textcolor>
+    </control>
+	
+	<control>
+      <description>End Time Info</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1700</posX>
+      <posY>1020</posY>
+      <label></label>
+      <align>right</align>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+    </control>
+		
+	<control>
+      <description>divider</description>
+      <type>image</type>
+      <id>130</id>
+      <posX>1530</posX>
+      <posY>810</posY>
+      <height>195</height>
+      <texture></texture>
+      <visible>!control.hasfocus(1237)</visible>
+      <colordiffuse>40ffffff</colordiffuse>
+    </control>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>328</posX>
+      <posY>930</posY>
+      <width>1111</width>
+      <height>31</height>
+      <texture></texture>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>TV Progress Bar</description>
+      <type>tvprogress</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>1070</posY>
+      <width>1920</width>
+      <height>17</height>
+      <toptexture>osd_progress_indicator.png</toptexture>
+      <TextureOffsetY>22</TextureOffsetY>
+      <bottomtexture>-</bottomtexture>
+      <texturetick>-</texturetick>
+      <lefttexture>-</lefttexture>
+      <midtexture>-</midtexture>
+      <righttexture>-</righttexture>
+      <logotexture>-</logotexture>
+      <fillbackgroundtexture>-</fillbackgroundtexture>
+      <fillbgxoff>-3</fillbgxoff>
+      <fillbgyoff>0</fillbgyoff>
+      <filltexture1>osd_progress_mid.png</filltexture1>
+      <filltexture2>osd_progress_mid.png</filltexture2>
+      <filltexture3>osd_progress_mid_orange.png</filltexture3>
+      <markertexture>osd_progress_mid_orange.png</markertexture>
+      <fillheight>17</fillheight>
+      <label>#TV.Record.percent1</label>
+      <label1>#TV.Record.percent2</label1>
+      <label2>#TV.Record.percent3</label2>
+      <labelmarkerstarts>#TV.Record.jumppoints</labelmarkerstarts>
+      <labelmarkerends>#TV.Record.chapters</labelmarkerends>
+      <startlabel />
+      <endlabel />
+      <toplabel />
+      <font>font11</font>
+      <textcolor>FFffffff</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Actual Program Info</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>280</posX>
+      <posY>975</posY>
+      <width>1420</width>
+      <label>#TV.View.description</label>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>On tv NEXT</description>
+      <id>37</id>
+      <type>textbox</type>
+      <posX>280</posX>
+      <posY>1020</posY>
+      <height>43</height>
+      <width>1423</width>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>!control.hasfocus(1237)+![control.isvisible(400)|control.isvisible(800)|control.isvisible(550)|control.isvisible(700)|control.isvisible(600)]</visible>
+    </control>
+    <control>
+      <description>TV Logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>860</posY>
+      <width>160</width>
+      <height>250</height>
+      <texture>#TV.View.thumb</texture>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <description>Channel</description>
+      <id>100</id>
+      <type>label</type>
+      <posX>3178</posX>
+      <posY>790</posY>
+      <width>148</width>
+      <height>43</height>
+    </control>
+    <control>
+      <description>Current channel</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>280</posX>
+      <posY>920</posY>
+      <width>1108</width>
+      <label>#TV.View.channel  |  #TV.View.title  |  #TV.View.start - #TV.View.stop</label>
+      <align>left</align>
+      <font>fontL2</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>rec logo</description>
+      <type>image</type>
+      <id>39</id>
+      <posX>1665</posX>
+      <posY>765</posY>
+      <width>73</width>
+      <height>73</height>
+      <texture>rec.png</texture>
+      <animation effect="zoom" start="100,100" end="110,110" time="500" condition="true" pulse="true">conditional</animation>
+    </control>
+	<!--
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>715</posY>
+      <height>185</height>
+      <width>1920</width>
+      <texture>osblack.png</texture>
+      <visible>control.hasfocus(1237)</visible>
+      <animation effect="slide" start="0,75" time="100" reversible="true">visible</animation>
+    </control>
+	-->
+    <control>
+      <description>Plot</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>280</posX>
+      <posY>910</posY>
+      <height>150</height>
+      <width>1200</width>
+      <align>left</align>
+      <label>#TV.View.description</label>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>control.hasfocus(1237)</visible>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+      <animation effect="slide" start="0,75" time="100" reversible="true">visible</animation>
+    </control>
+    <import>common.osd.buttons.xml</import>
+    <!-- ***************************** THESE CONTROLS ARE NOT USED IN THIS OSD  ********************************** -->
+    <!-- ***************************** BUT ARE ESSENTIAL TO KEEP COMPATABILITY  ********************************** -->
+    <!-- ***************************** AND KEEP ERROR.LOG FREE OF ERRORS  **************************************** -->
+    <control>
+      <description>Current Time Info</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>3208</posX>
+      <posY>893</posY>
+      <label>-</label>
+      <align>left</align>
+      <font>font16</font>
+      <textcolor>ivory</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Channel Info</description>
+      <type>label</type>
+      <id>35</id>
+      <posX>4318</posX>
+      <posY>893</posY>
+      <label>-</label>
+    </control>
+    <control>
+      <description>Plot</description>
+      <type>textboxscrollup</type>
+      <id>38</id>
+      <posX>208</posX>
+      <posY>957</posY>
+      <width>1348</width>
+      <height>0</height>
+      <align>left</align>
+      <label>#TV.View.description</label>
+      <font>font12</font>
+      <textcolor>black</textcolor>
+      <shadowAngle>0</shadowAngle>
+      <shadowDistance>0</shadowDistance>
+    </control>
+    <control>
+      <description>On tv NOW</description>
+      <id>36</id>
+      <type>textbox</type>
+      <posX>3328</posX>
+      <posY>834</posY>
+      <width>1108</width>
+      <height>43</height>
+      <align>left</align>
+      <font>font18</font>
+      <textcolor>ivory</textcolor>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Channel Button Up</description>
+      <type>button</type>
+      <id>31</id>
+      <posX>3195</posX>
+      <posY>907</posY>
+      <width>58</width>
+      <height>43</height>
+      <textureFocus>scroll-up-focus.png</textureFocus>
+      <textureNoFocus>scroll-up.png</textureNoFocus>
+      <label>-</label>
+      <onleft>1237</onleft>
+      <onright>32</onright>
+      <onup>31</onup>
+      <ondown>1237</ondown>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Channel Button Down</description>
+      <type>button</type>
+      <id>32</id>
+      <posX>3258</posX>
+      <posY>903</posY>
+      <width>58</width>
+      <height>43</height>
+      <textureFocus>scroll-down-focus.png</textureFocus>
+      <textureNoFocus>scroll-down.png</textureNoFocus>
+      <label>-</label>
+      <onleft>31</onleft>
+      <onright>1237</onright>
+      <onup>32</onup>
+      <ondown>1237</ondown>
+      <visible>!control.hasfocus(1237)</visible>
+    </control>
+    <control>
+      <description>Program Button Up</description>
+      <type>button</type>
+      <id>33</id>
+      <posX>3208</posX>
+      <posY>883</posY>
+      <width>36</width>
+      <height>36</height>
+      <textureFocus>scroll-up-focus-black.png</textureFocus>
+      <textureNoFocus>scroll-up-black.png</textureNoFocus>
+      <label>-</label>
+      <onleft>31</onleft>
+      <onright>34</onright>
+      <onup>210</onup>
+      <ondown>31</ondown>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>Program Button Down</description>
+      <type>button</type>
+      <id>34</id>
+      <posX>3261</posX>
+      <posY>865</posY>
+      <width>36</width>
+      <height>36</height>
+      <textureFocus>scroll-down-focus-black.png</textureFocus>
+      <textureNoFocus>scroll-down-black.png</textureNoFocus>
+      <label>-</label>
+      <onleft>33</onleft>
+      <onright>31</onright>
+      <onup>210</onup>
+      <ondown>31</ondown>
+      <visible>no</visible>
+    </control>
+  </controls>
+</window>
+
+

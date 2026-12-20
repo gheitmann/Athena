@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>7970</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#itemcount:</define>
+  <controls>
+    <control>
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background_02.jpg</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+    <control>
+      <description>General Overlay</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>40</posX>
+      <posY>135</posY>
+      <width>1832</width>
+      <height>943</height>
+    <texture>0011.png</texture>
+    </control>
+
+	<control>
+		  <description>Current window</description>
+		  <type>label</type>
+		  <id>16</id>
+		  <posX>1810</posX>
+		  <posY>33</posY>
+		  <align>right</align>
+		  <width>1800</width>
+		  <font>fontL</font>		  
+		  <label>#MailTip.MailboxDescription  MailTip</label>
+		  <textcolor>eaeaea</textcolor>		  
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+		  <description>Date / Time</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posX>1810</posX>
+		  <posY>113</posY>
+		  <label>#time #date | #MailTip.MailNumber #MailTip.TranslationOf #MailTip.MailCount</label>
+		  <align>right</align>
+		  <font>fontL2</font>
+		  <textcolor>eaeaea</textcolor>
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    <!-- *** Button *** -->
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>150</posX>
+      <posY>230</posY>
+      <layout>StackLayout</layout>
+      <control>
+        <description>Mailbox</description>
+        <type>button</type>
+        <id>2</id>
+        <label>Mailbox...</label>
+        <onup>9</onup>
+        <ondown>3</ondown>
+        <onleft>50</onleft>
+        <onright>50</onright>
+      </control>
+      <control>
+        <description>Delete/Trash</description>
+        <type>button</type>
+        <id>3</id>
+        <label>Delete/Trash messages</label>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <onleft>50</onleft>
+        <onright>50</onright>
+      </control>
+      <control>
+        <description>Delete/Trash All</description>
+        <type>button</type>
+        <id>4</id>
+        <label>Delete/Trash all messages</label>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <onleft>50</onleft>
+        <onright>50</onright>
+      </control>
+      <control>
+        <description>Save attachments</description>
+        <type>button</type>
+        <id>5</id>
+        <label>Save attachments</label>
+        <onup>4</onup>
+        <ondown>9</ondown>
+        <onleft>50</onleft>
+        <onright>50</onright>
+      </control>
+      <control>
+        <description>Synchronize</description>
+        <type>button</type>
+        <id>9</id>
+        <label>Synchronize</label>
+        <onup>5</onup>
+        <ondown>2</ondown>
+        <onleft>50</onleft>
+        <onright>50</onright>
+      </control>
+    </control>
+    <!-- *** Action *** -->
+    <control>
+      <description>Action</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>100</posX>
+      <posY>35</posY>
+      <width>1006</width>
+      <align>left</align>
+      <font>font10</font>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff202020</shadowColor>
+      <textcolor>ivory</textcolor>
+      <colordiffuse>ffffffff</colordiffuse>
+      <label>#MailTip.TranslationAction</label>
+      <visible>![control.isvisible(12)|control.isvisible(13)]+string.equals(#MailTip.MailSender, )</visible>
+    </control>
+    <!-- *** Progress *** -->
+    <control>
+      <description>Progress Text</description>
+      <type>label</type>
+      <id>12</id>
+      <posX>100</posX>
+      <posY>35</posY>
+      <width>1006</width>
+      <align>left</align>
+      <font>font10</font>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff202020</shadowColor>
+      <textcolor>ivory</textcolor>
+      <colordiffuse>ffffffff</colordiffuse>
+      <label>#MailTip.TranslationAction #MailTip.ReceiveProgress...</label>
+      <visible>string.equals(#MailTip.Action,Receive)+string.equals(#MailTip.MailSender, )</visible>
+    </control>
+    <!-- *** List *** -->
+    <control>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <id>50</id>
+      <posX>637</posX>
+      <posY>230</posY>
+      <width>843</width>
+      <height>473</height>
+      <PinIconXOff>4</PinIconXOff>
+      <PinIconYOff>1</PinIconYOff>
+      <PinIconWidth>32</PinIconWidth>
+      <PinIconHeight>32</PinIconHeight>
+      <scrollbarHeight>400</scrollbarHeight>
+      <scrollbarbg>bar_vert.png</scrollbarbg>
+      <scrollbartop>mouse_left_horizontal.png</scrollbartop>
+      <scrollbarbottom>mouse_right_horizontal.png</scrollbarbottom>
+      <scrollbarXOff>10</scrollbarXOff>
+      <scrollbarYOff>0</scrollbarYOff>
+      <showScrollbar>yes</showScrollbar>
+      <scrollbarwidth>20</scrollbarwidth>
+      <onleft>2</onleft>
+      <visible>string.equals(#MailTip.Action,Idle)</visible>
+    </control>
+    <!-- *** Item Selection Mail Priority *** -->
+    <!--control>
+			<type>image</type>
+			<id>0</id>
+			<posX>410</posX>
+			<posY>600</posY>
+			<width>64</width>
+			<height>64</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#MailTip.MailEnvelopeImage</texture>
+			<visible>!string.equals(#MailTip.MailSender, )</visible>
+		</control-->
+    <!-- *** Item Selection Mail Description *** -->
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>100</posX>
+      <posY>35</posY>
+      <width>1006</width>
+      <align>left</align>
+      <font>font10</font>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff202020</shadowColor>
+      <textcolor>ivory</textcolor>
+      <colordiffuse>ffffffff</colordiffuse>
+      <label>#MailTip.MailSender, #MailTip.MailDate #MailTip.MailTime, #MailTip.TranslationPriority: #MailTip.MailPriority (#MailTip.MailSize)</label>
+      <visible>!string.equals(#MailTip.MailSender, )+!skin.hassetting(#skin.noclock)</visible>
+    </control>
+
+    <!-- *** Item Selection Mail Text *** -->
+    <!--control>
+      <description>text background image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>470</posX>
+      <posY>657</posY>
+      <width>1370</width>
+      <height>396</height>
+      <texture>osd-background.png</texture>
+    </control>
+    <control>
+      <description>Text</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>506</posX>
+      <posY>678</posY>
+      <width>1265</width>
+      <height>354</height>
+      <align>left</align>
+      <font>font11</font>
+      <label>#MailTip.MailText</label>
+      <visible>!string.equals(#MailTip.MailSender, )</visible>
+    </control-->
+    <control>
+      <description>Empty Mailbox Text</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>633</posX>
+      <posY>250</posY>
+      <width>506</width>
+      <label>#MailTip.TranslationMailboxEmpty</label>
+      <align>center</align>
+      <font>font16</font>
+      <visible>!string.equals(#MailTip.MailboxIncomingHost, )+string.equals(#MailTip.MailCount,0)</visible>
+    </control>
+    <!-- *** Undefined Mailbox Text *** -->
+    <control>
+      <description>Undefined Mailbox Text</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>633</posX>
+      <posY>250</posY>
+      <width>506</width>
+      <label>#MailTip.TranslationMailboxUndefined</label>
+      <align>center</align>
+      <font>font16</font>
+      <visible>string.equals(#MailTip.MailboxIncomingHost, )+string.equals(#MailTip.MailCount, )</visible>
+    </control>
+  </controls>
+</window>

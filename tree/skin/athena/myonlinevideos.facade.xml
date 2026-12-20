@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+  <!-- Details Box -->
+  <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>100</posX>
+      <posY>960</posY>     
+      <width>1700</width> 
+      <font>fontL2</font>          
+      <textcolor>eaeaea</textcolor>
+      <align>center</align> 
+      <label>#selecteditem</label>
+      <visible>[facadeview.largeicons|facadeview.smallicons]</visible> 
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>     
+    </control>   
+	
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <visible>!Control.HasFocus(50)</visible>
+      <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>      
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>         
+	  <posX>850</posX>
+	  <posY>230</posY>
+          <width>878</width>
+	  <height>430</height>
+          <onleft>2</onleft>
+          <onright>2</onright>
+	  <textureHeight>45</textureHeight>          
+          <scrollOffset>2</scrollOffset>
+          <font>font12</font>
+          <font2>font10</font2>
+	  <textureFocus>0012_btn.png</textureFocus>
+	  <textcolor>ffffffff</textcolor>
+	  <textcolorNoFocus>ff444444</textcolorNoFocus>
+          <textYOff2>0</textYOff2>
+	  <textXOff2>2000</textXOff2>
+          <IconXOff>3000</IconXOff> 
+          <PinIconWidth>40</PinIconWidth>
+          <PinIconHeight>40</PinIconHeight>
+          <PinIconXOff>2575</PinIconXOff>
+          <PinIconYOff>6</PinIconYOff>          
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <posX>165</posX>
+          <posY>230</posY>
+          <width>1730</width>
+          <height>750</height>
+          <scrollOffset>1</scrollOffset>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <itemWidth>197</itemWidth>
+          <itemHeight>137</itemHeight>
+          <textureWidth>195</textureWidth>
+          <textureHeight>135</textureHeight>
+          <thumbWidth>195</thumbWidth>
+          <thumbHeight>135</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>
+          <keepaspectratio>yes</keepaspectratio>
+          <itemWidthBig>317</itemWidthBig>
+          <itemHeightBig>224</itemHeightBig>
+          <textureWidthBig>315</textureWidthBig>
+          <textureHeightBig>222</textureHeightBig>
+          <thumbWidthBig>315</thumbWidthBig>
+          <thumbHeightBig>222</thumbHeightBig>
+          <thumbPosXBig>0</thumbPosXBig>
+          <thumbPosYBig>0</thumbPosYBig>
+          <zoomXPixels>50</zoomXPixels>
+          <zoomYPixels>50</zoomYPixels>
+          <hideUnfocusTexture>yes</hideUnfocusTexture>
+          <renderFocusText>no</renderFocusText>
+          <renderUnfocusText>no</renderUnfocusText>
+          <showFrame>true</showFrame>
+          <textureMask>Picturethumbmask.png</textureMask>
+          <frameNoFocus>Picturethumbframe.png</frameNoFocus>
+          <frameFocus>Picturethumbframe.png</frameFocus>
+          <imageFolder>-</imageFolder>
+          <imageFolderFocus>-</imageFolderFocus>
+          <keepaspectratio>yes</keepaspectratio>
+          <font>font10</font>
+          <spinCanFocus>no</spinCanFocus>
+          <dimColor>ffffffff</dimColor>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

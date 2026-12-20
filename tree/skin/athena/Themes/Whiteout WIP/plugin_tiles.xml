@@ -1,0 +1,420 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+  
+  <!-- Arrow indicator -->
+	  
+	  <control>
+        <description>next menu</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1800</posX>
+        <posY>310</posY>
+		<height>506</height>
+		<width>64</width>
+        <texture>right.png</texture>
+        <align>left</align>
+        <font>font10</font>
+        <visible>control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(5005) | control.hasfocus(5006)</visible>
+        <colordiffuse>ffffffff</colordiffuse>
+		<animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+      </control>
+	  
+	  <control>
+        <description>next menu</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>50</posX>
+        <posY>310</posY>
+		<height>506</height>
+		<width>64</width>
+        <texture>left.png</texture>
+        <align>left</align>
+        <font>font10</font>
+        <visible>control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+        <colordiffuse>ffffffff</colordiffuse>
+		<animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+      </control>
+  
+    <!--************************************************-->
+    <!--*********** FIRST PAGE OF PLUGINS **************-->
+	<!--************************************************-->
+	
+	<control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>plugins_shad.png</texture>
+	  <shouldCache>true</shouldCache>
+      <colordiffuse>ffffffff</colordiffuse>
+	  <visible>control.hasfocus(5005) | control.hasfocus(5006) | control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(99901) | control.hasfocus(99902) | control.hasfocus(77801)</visible>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	</control>
+	
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+    <control>
+      <description>tile 1</description>
+      <hyperlink>#tile1.hyperlink</hyperlink>
+      <label>#tile.pluginlabel1</label>
+      <textureNoFocus mask="side_tilemask.png">#tile1plugin.hyperlink.small.jpg</textureNoFocus>
+      <textureFocus mask="side_tilemask.png" overlay="edge_overlayside.png">#tile1plugin.hyperlink.small.jpg</textureFocus>
+      <type>button</type>
+      <id>77785</id>
+      <posX>100</posX>
+      <posY>230</posY>
+      <height>230</height>
+      <width>400</width>
+      <textalign>center</textalign>
+      <textYOff>65</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>5005</onup>
+      <onleft>5</onleft>
+      <onright>77787</onright>
+      <ondown>77786</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <animation effect="rotate" delay="0" end="90" time="0" loop="false" condition="true">Conditional</animation>
+      <visible allowhiddenfocus="true">control.hasfocus(5005) | control.hasfocus(5006) | control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(99901) | control.hasfocus(99902) | control.hasfocus(77801)</visible>
+    </control>
+
+    	
+	<control>
+      <description>tile 2</description>
+      <hyperlink>#tile2.hyperlink</hyperlink>
+      <label>#tile.pluginlabel2</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile2plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile2plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>77787</id>
+      <posX>440</posX>
+      <posY>145</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>5005</onup>
+	  <onright>77789</onright>
+      <onleft>77785</onleft>
+      <ondown>77788</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+      <visible allowhiddenfocus="true">control.hasfocus(5005) | control.hasfocus(5006) | control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(99901) | control.hasfocus(99902) | control.hasfocus(77801)</visible>
+    </control>
+
+	
+	    <control>
+      <description>tile 3</description>
+      <hyperlink>#tile3.hyperlink</hyperlink>
+      <label>#tile.pluginlabel3</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile3plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile3plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>77789</id>
+      <posX>1090</posX>
+      <posY>145</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+	  <ondown>77790</ondown>
+      <onup>5005</onup>
+      <onright>99910</onright>
+	  <onleft>77787</onleft>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+      <visible allowhiddenfocus="true">[control.hasfocus(5005) | control.hasfocus(5006) | control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(99901) | control.hasfocus(77801)]+!string.equals(#skin.tilenav3,99902)</visible>
+    </control>
+	
+
+	 <control>
+      <description>tile 4</description>
+      <hyperlink>#tile4.hyperlink</hyperlink>
+      <label>#tile.pluginlabel4</label>
+      <textureNoFocus mask="side_tilemask.png">#tile4plugin.hyperlink.small.jpg</textureNoFocus>
+      <textureFocus mask="side_tilemask.png" overlay="edge_overlayside.png">#tile4plugin.hyperlink.small.jpg</textureFocus>
+      <type>button</type>
+      <id>77786</id>
+      <posX>100</posX>
+      <posY>651</posY>
+      <width>400</width>
+      <height>230</height>
+      <textalign>center</textalign>
+      <textYOff>65</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>77785</onup>
+      <onleft>77786</onleft>
+      <onright>77788</onright>
+      <ondown>77786</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <animation effect="rotate" delay="0" end="90" time="0" loop="false" condition="true">Conditional</animation>
+      <visible allowhiddenfocus="true">control.hasfocus(5005) | control.hasfocus(5006) | control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(99901) | control.hasfocus(99902) | control.hasfocus(77801)</visible>
+    </control>
+	
+	<control>
+      <description>tile 5</description>
+      <hyperlink>#tile5.hyperlink</hyperlink>
+      <label>#tile.pluginlabel5</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile5plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile5plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>77788</id>
+      <posX>440</posX>
+      <posY>567</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>77787</onup>
+      <onleft>77786</onleft>
+      <ondown>77788</ondown>
+	  <onright>77790</onright>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+      <visible allowhiddenfocus="true">control.hasfocus(5005) | control.hasfocus(5006) | control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(99901) | control.hasfocus(99902)</visible>
+    </control>
+
+	
+    <control>
+      <description>tile 6</description>
+      <hyperlink>#tile6.hyperlink</hyperlink>
+      <label>#tile.pluginlabel6</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile6plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile6plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>77790</id>
+      <posX>1090</posX>
+      <posY>567</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+	  <onup>77789</onup>
+      <onleft>77788</onleft>
+      <onright>99910</onright>
+      <ondown>77790</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+      <visible allowhiddenfocus="true">control.hasfocus(5005) | control.hasfocus(5006) | control.hasfocus(77785) | control.hasfocus(77786) | control.hasfocus(77787) | control.hasfocus(77788) | control.hasfocus(77789) | control.hasfocus(77790) | control.hasfocus(99902) | control.hasfocus(77801)</visible>
+    </control>
+	
+    </control>
+	
+	<!--************************************************-->
+    <!--*********** SECOND PAGE OF PLUGINS *************-->
+	<!--************************************************-->
+	
+	<control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>plugins_shad.png</texture>
+	  <shouldCache>true</shouldCache>
+      <colordiffuse>ffffffff</colordiffuse>
+	  <visible>control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	</control>
+	
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  
+    <control>
+      <description>tile 7</description>
+      <hyperlink>#tile7.hyperlink</hyperlink>
+      <label>#tile.pluginlabel7</label>
+      <textureNoFocus mask="side_tilemask.png">#tile7plugin.hyperlink.small.jpg</textureNoFocus>
+      <textureFocus mask="side_tilemask.png" overlay="edge_overlayside.png">#tile7plugin.hyperlink.small.jpg</textureFocus>
+      <type>button</type>
+      <id>99910</id>
+      <posX>100</posX>
+      <posY>230</posY>
+      <height>230</height>
+      <width>400</width>
+      <textalign>center</textalign>
+      <textYOff>65</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>5005</onup>
+      <onleft>77789</onleft>
+      <onright>99911</onright>
+      <ondown>99913</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <animation effect="rotate" delay="0" end="90" time="0" loop="false" condition="true">Conditional</animation>
+	  <visible allowhiddenfocus="true">control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+    </control>
+
+    	
+	<control>
+      <description>tile 8</description>
+      <hyperlink>#tile8.hyperlink</hyperlink>
+      <label>#tile.pluginlabel8</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile8plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile8plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>99911</id>
+      <posX>440</posX>
+      <posY>145</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>5005</onup>
+	  <onright>99912</onright>
+      <onleft>99910</onleft>
+      <ondown>99914</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <visible allowhiddenfocus="true">control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+    </control>
+
+	
+	    <control>
+      <description>tile 9</description>
+      <hyperlink>#tile9.hyperlink</hyperlink>
+      <label>#tile.pluginlabel9</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile9plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile9plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>99912</id>
+      <posX>1090</posX>
+      <posY>145</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+	  <ondown>99915</ondown>
+      <onup>5005</onup>
+      <onright>99912</onright>
+	  <onleft>99911</onleft>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <visible allowhiddenfocus="true">control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+    </control>
+	
+
+	 <control>
+      <description>tile 10</description>
+      <hyperlink>#tile10.hyperlink</hyperlink>
+      <label>#tile.pluginlabel10</label>
+      <textureNoFocus mask="side_tilemask.png">#tile10plugin.hyperlink.small.jpg</textureNoFocus>
+      <textureFocus mask="side_tilemask.png" overlay="edge_overlayside.png">#tile10plugin.hyperlink.small.jpg</textureFocus>
+      <type>button</type>
+      <id>99913</id>
+      <posX>100</posX>
+      <posY>651</posY>
+      <width>400</width>
+      <height>230</height>
+      <textalign>center</textalign>
+      <textYOff>65</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>99910</onup>
+      <onleft>77790</onleft>
+      <onright>99914</onright>
+      <ondown>99913</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <animation effect="rotate" delay="0" end="90" time="0" loop="false" condition="true">Conditional</animation>
+	  <visible allowhiddenfocus="true">control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+    </control>
+	
+	<control>
+      <description>tile 11</description>
+      <hyperlink>#tile11.hyperlink</hyperlink>
+      <label>#tile.pluginlabel11</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile11plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile11plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>99914</id>
+      <posX>440</posX>
+      <posY>567</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+      <onup>99911</onup>
+      <onleft>99913</onleft>
+      <ondown>99914</ondown>
+	  <onright>99915</onright>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <visible allowhiddenfocus="true">control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+    </control>
+
+	
+    <control>
+      <description>tile 12</description>
+      <hyperlink>#tile12.hyperlink</hyperlink>
+      <label>#tile.pluginlabel12</label>
+      <textureNoFocus mask="series_tile_mask.png">#tile12plugin.hyperlink.jpg</textureNoFocus>
+      <textureFocus mask="series_tile_mask.png" overlay="edge_overlay.png">#tile12plugin.hyperlink.jpg</textureFocus>
+      <type>button</type>
+      <id>99915</id>
+      <posX>1090</posX>
+      <posY>567</posY>
+      <height>400</height>
+      <width>630</width>
+      <textalign>center</textalign>
+	  <textYOff>110</textYOff>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <font>fontlight</font>
+	  <onup>99912</onup>
+      <onleft>99914</onleft>
+      <onright>99915</onright>
+      <ondown>99915</ondown>
+      <animation effect="zoom" end="102,102" center="0,0" time="200">Focus</animation>
+      <animation effect="slide" start="-1500,0" end="0,0" reversible="true" time="300">visible</animation>
+	  <visible allowhiddenfocus="true">control.hasfocus(99910) | control.hasfocus(99911) | control.hasfocus(99912) | control.hasfocus(99913) | control.hasfocus(99914) | control.hasfocus(99915)</visible>
+    </control>
+	
+    </control>
+  </controls>
+</window>

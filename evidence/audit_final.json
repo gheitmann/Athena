@@ -1,0 +1,832 @@
+{
+  "skin": "C:\\OpenCode\\Athena\\tree\\skin\\athena",
+  "blocking": [],
+  "warnings": [
+    {
+      "kind": "duplicate-id",
+      "id": "1",
+      "files": [
+        "alternate mytvhomeserver.xml",
+        "mytvhomeserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "510",
+      "files": [
+        "mymusicplayingnow.xml",
+        "mymusicplayingnowanvu.xml",
+        "mymusicplayingnowledvu.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "1000",
+      "files": [
+        "dialogsharedrives.xml",
+        "settings_common_sharefolders.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "3005",
+      "files": [
+        "topbar.xml",
+        "topbarhome.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "31415",
+      "files": [
+        "imdb+.xml",
+        "imdb.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "87262",
+      "files": [
+        "trakt.recommendations.shows.xml",
+        "trakt.related.shows.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "87263",
+      "files": [
+        "trakt.recommendations.movies.xml",
+        "trakt.related.movies.xml"
+      ]
+    },
+    {
+      "kind": "missing-window",
+      "id": "3",
+      "reference_file": "myprograms.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "18",
+      "reference_file": "settingsosd.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "701",
+      "reference_file": "settings_recording.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "702",
+      "reference_file": "settings_tvsort.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "706",
+      "reference_file": "settings_tvepg.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "707",
+      "reference_file": "settings_tvepg_select.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "761",
+      "reference_file": "dialogtvguide.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1206",
+      "reference_file": "dialogfileinfo.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1599",
+      "reference_file": "musicinfohandler.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1972",
+      "reference_file": "veracontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1973",
+      "reference_file": "veradialogdevicecontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1974",
+      "reference_file": "veradialogactiontrigger.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1975",
+      "reference_file": "veradialogscenecontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1987",
+      "reference_file": "videosearch.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2022",
+      "reference_file": "dialoguserrating.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2102",
+      "reference_file": "mp-mytorrents.dialogchecklist.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2345",
+      "reference_file": "shoutcastdirectorylistview.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2600",
+      "reference_file": "myweather.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3004",
+      "reference_file": "volumeoverlay.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3013",
+      "reference_file": "mynotifier.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3355",
+      "reference_file": "apodplugin.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3356",
+      "reference_file": "bingimage.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3359",
+      "reference_file": "screencontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3362",
+      "reference_file": "volumecontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3363",
+      "reference_file": "voicememo.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3847",
+      "reference_file": "mpnzb.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "4756",
+      "reference_file": "mytranslator.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "4855",
+      "reference_file": "wifimanager.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "5000",
+      "reference_file": "pictureexifinfo.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "5678",
+      "reference_file": "mp-mytorrents.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "6799",
+      "reference_file": "tvgemist_main.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7890",
+      "reference_file": "myradiolastfm.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7969",
+      "reference_file": "sleepcontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7972",
+      "reference_file": "htpcinfo.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7978",
+      "reference_file": "worldclock.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7979",
+      "reference_file": "worldnews.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7980",
+      "reference_file": "mediatip.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7981",
+      "reference_file": "worldplaces.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7983",
+      "reference_file": "powercontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7986",
+      "reference_file": "myfilms.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7987",
+      "reference_file": "myfilmsdetail.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7988",
+      "reference_file": "myfilmsdialograting.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7991",
+      "reference_file": "myfilmsactorsinfo.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7992",
+      "reference_file": "myfilmscovermanager.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7997",
+      "reference_file": "myfilmsdialogimageselect.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "9533",
+      "reference_file": "mymplayer.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "9548",
+      "reference_file": "axiscameras.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "9817",
+      "reference_file": "tvseries.artworkchooser.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "50910",
+      "reference_file": "myemulators.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "56345",
+      "reference_file": "mptransmission.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "56348",
+      "reference_file": "mptransmission.details.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "79800",
+      "reference_file": "mediatipoverlay.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "79810",
+      "reference_file": "worldplacesoverlay.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87100",
+      "reference_file": "trakt.popular.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87101",
+      "reference_file": "trakt.popular.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87102",
+      "reference_file": "trakt.popular.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87279",
+      "reference_file": "trakt.settings.accountauth.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87500",
+      "reference_file": "trakt.tv.menu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87501",
+      "reference_file": "trakt.movies.menu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87502",
+      "reference_file": "trakt.lists.menu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87600",
+      "reference_file": "trakt.person.summary.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87601",
+      "reference_file": "trakt.person.credits.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87602",
+      "reference_file": "trakt.person.credits.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87603",
+      "reference_file": "trakt.credits.movie.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87604",
+      "reference_file": "trakt.credits.show.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87605",
+      "reference_file": "trakt.anticipated.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87606",
+      "reference_file": "trakt.anticipated.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87607",
+      "reference_file": "trakt.boxoffice.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87700",
+      "reference_file": "trakt.calendar.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87701",
+      "reference_file": "trakt.userfavorite.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87702",
+      "reference_file": "trakt.userfavorite.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87703",
+      "reference_file": "trakt.favorited.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87704",
+      "reference_file": "trakt.favorited.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "97654",
+      "reference_file": "settings_extras.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "99207",
+      "reference_file": "notificationbar.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "99555",
+      "reference_file": "myvideoimporter.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "99991",
+      "reference_file": "trakt.pincodedialog.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "181966",
+      "reference_file": "dlcentral.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "426144",
+      "reference_file": "mypipes.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1234711",
+      "reference_file": "myhexxagon.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2821976",
+      "reference_file": "shortcuter.navigator.dialogmenu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "22031923",
+      "reference_file": "myyahtzee.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "22031969",
+      "reference_file": "myconnect4.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "28111966",
+      "reference_file": "dlcentral.status.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "32647501",
+      "reference_file": "myfrustration.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "165654465",
+      "reference_file": "clickfinderprogramguide.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "464554871",
+      "reference_file": "fritzmanager.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544651",
+      "reference_file": "clickfinderprogramguidesetting.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544652",
+      "reference_file": "clickfinderprogramguidedetail.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544653",
+      "reference_file": "clickfinderprogramguideitems.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544654",
+      "reference_file": "clickfinderprogramguidecategories.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544655",
+      "reference_file": "clickfinderprogramguidedialogselect2.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544656",
+      "reference_file": "clickfinderprogramguidehighlights.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544657",
+      "reference_file": "clickfinderprogramguideepisodepreview.xml"
+    }
+  ],
+  "unresolved_textures": {
+    "Animations\\Background_stage.png": [
+      "MusicMenu.xml"
+    ],
+    "BBCWeather\\five_day_group.png": [
+      "BBCWeather.xml"
+    ],
+    "BBCWeather\\header_BBCWeather.png": [
+      "BBCWeather.xml"
+    ],
+    "BBCWeather\\map_background.png": [
+      "BBCWeather.xml"
+    ],
+    "BBCWeather\\overlay.png": [
+      "BBCWeather.xml"
+    ],
+    "BH Music.jpg": [
+      "MyMusicCoverArtGrabberResults.xml",
+      "MyMusicPlayingNowAnVU.xml",
+      "MyMusicPlayingNowLedVU.xml"
+    ],
+    "BH Radio.jpg": [
+      "myradiorecorded.xml",
+      "myradiosearch.xml"
+    ],
+    "BH TV.jpg": [
+      "TVSeries.Actors.xml"
+    ],
+    "BH Videos.jpg": [
+      "Trakt.Friends.xml"
+    ],
+    "BH background.png": [
+      "myHome.xml",
+      "myHomePlugIns.xml"
+    ],
+    "Menu_bk.png": [
+      "MyMusicPlayingNow.xml"
+    ],
+    "ScoreCenter\\Football.png": [
+      "MyScoreCenter.xml"
+    ],
+    "Trailers_logo.png": [
+      "ShowTimesGUI.xml"
+    ],
+    "VisualizationTrackInfo.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "album_preview_thumb_background.png": [
+      "infoservice.twitter.xml"
+    ],
+    "amazonlogo.png": [
+      "MyMusicCoverArtGrabberProgress.xml",
+      "MyMusicCoverArtGrabberResults.xml"
+    ],
+    "background_white_mpictures.jpg": [
+      "TVSeries.FanArt.xml"
+    ],
+    "background_white_mpictures.png": [
+      "PandoraMusicBox.xml",
+      "Trakt.Friends.xml",
+      "movingpictures.importer.xml",
+      "myradiorecorded.xml",
+      "myradiosearch.xml"
+    ],
+    "backgroundshadow3.png": [
+      "MyScoreCenter.xml",
+      "common.window.xml",
+      "mytvtuningdetails.xml"
+    ],
+    "button-cd-focus.png": [
+      "dialogFileStacking.xml"
+    ],
+    "button-cd-nofocus.png": [
+      "dialogFileStacking.xml"
+    ],
+    "button_small_settings_nofocus.png": [
+      "myradioguide.xml"
+    ],
+    "coverart_logo.png": [
+      "MyMusicCoverArtGrabberProgress.xml"
+    ],
+    "dialogue_ok_focus.png": [
+      "MyScoreCenterNotify.xml"
+    ],
+    "dialogue_ok_nofocus.png": [
+      "MyScoreCenterNotify.xml"
+    ],
+    "dialogue_shutdown_focus.png": [
+      "RadioTimeMiniGuide.xml"
+    ],
+    "dialogue_shutdown_nofocus.png": [
+      "RadioTimeMiniGuide.xml"
+    ],
+    "emtpy.png": [
+      "references.xml"
+    ],
+    "fastforward_enabled.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml",
+      "videoOverlayTop.xml"
+    ],
+    "hiddenmenu_item_selected.png": [
+      "MediaBrowser.Main.HiddenMenu.xml"
+    ],
+    "hiddenmenu_tab.png": [
+      "MediaBrowser.Main.HiddenMenu.xml"
+    ],
+    "hiddenmenu_tab_up.png": [
+      "MediaBrowser.Main.HiddenMenu.xml"
+    ],
+    "hover_Twitter.png": [
+      "infoservice.twitter.xml"
+    ],
+    "hover_my music.png": [
+      "pandora.autofanart.xml"
+    ],
+    "hover_my news.png": [
+      "infoservice.feeds.xml"
+    ],
+    "hover_my radio.png": [
+      "PandoraMusicBox.xml"
+    ],
+    "icon-folder.png": [
+      "myLyrics.xml"
+    ],
+    "info_bar.png": [
+      "MediaBrowser.Details.xml"
+    ],
+    "list_poster_shadow.png": [
+      "MediaBrowser.Details.Episode.xml",
+      "MediaBrowser.Main.Views.xml"
+    ],
+    "listscroller_bg.png": [
+      "MediaBrowser.Main.xml"
+    ],
+    "logo_crossfade.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml"
+    ],
+    "logo_gap.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml"
+    ],
+    "logo_gapless.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml"
+    ],
+    "logo_stop.png": [
+      "MyMusicFullScreenVisualization.xml"
+    ],
+    "logoframe.png": [
+      "MediaBrowser.Details.xml",
+      "MediaBrowser.Main.Views.Thumb.xml",
+      "MediaBrowser.Main.Views.xml"
+    ],
+    "menu.png": [
+      "File Explorer_dialog.xml"
+    ],
+    "menu_bg.png": [
+      "MediaBrowser.Main.HiddenMenu.xml"
+    ],
+    "menu_slide_background.png": [
+      "infoservice.twitter.xml"
+    ],
+    "music_logo.png": [
+      "myLyrics.xml"
+    ],
+    "myvideos_play_focus.png": [
+      "MediaBrowser.Details.xml"
+    ],
+    "myvideos_play_nofocus.png": [
+      "MediaBrowser.Details.xml"
+    ],
+    "nowplaying_background.png": [
+      "myLyrics.xml"
+    ],
+    "osd_play_focus.png": [
+      "dialogRating.xml"
+    ],
+    "osd_play_nofocus.png": [
+      "dialogRating.xml"
+    ],
+    "osd_progress_BH Music.jpg": [
+      "MyMusicCoverArtGrabberProgress.xml"
+    ],
+    "pandora_logo.png": [
+      "PandoraMusicBox.xml"
+    ],
+    "pandora_progress.png": [
+      "PandoraMusicBox.xml"
+    ],
+    "pandora_progress_tray.png": [
+      "PandoraMusicBox.xml"
+    ],
+    "pandora_tile.png": [
+      "PandoraMusicBox.xml"
+    ],
+    "pandora_tile_focus.png": [
+      "PandoraMusicBox.xml"
+    ],
+    "pause_enabled.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "PandoraMusicBox.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml",
+      "videoOverlayTop.xml"
+    ],
+    "play_enabled.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml"
+    ],
+    "playlist_sub_nofocus.png": [
+      "common.facade.music.xml",
+      "references.xml"
+    ],
+    "preview.jpg": [
+      "settings_GUI_Skin.xml"
+    ],
+    "progress_back.png": [
+      "references.xml"
+    ],
+    "recording.png": [
+      "tvZAPOSD.xml"
+    ],
+    "rew_enabled.png": [
+      "MyMusicFullScreenVisualization.xml",
+      "musicOverlay.xml",
+      "videoOverlay.xml",
+      "videoOverlayTop.xml"
+    ],
+    "scroll-down-black.png": [
+      "TVOSD.xml"
+    ],
+    "scroll-down-focus-black.png": [
+      "TVOSD.xml"
+    ],
+    "scroll-down-focus.png": [
+      "TVOSD.xml"
+    ],
+    "scroll-down.png": [
+      "TVOSD.xml"
+    ],
+    "scroll-up-black.png": [
+      "TVOSD.xml"
+    ],
+    "scroll-up-focus-black.png": [
+      "TVOSD.xml"
+    ],
+    "scroll-up-focus.png": [
+      "TVOSD.xml"
+    ],
+    "scroll-up.png": [
+      "TVOSD.xml"
+    ],
+    "scrollbar_bg_hor.png": [
+      "MediaBrowser.Main.xml"
+    ],
+    "scrollbar_left_hor.png": [
+      "MediaBrowser.Main.xml"
+    ],
+    "scrollbar_right_hor.png": [
+      "MediaBrowser.Main.xml"
+    ],
+    "semi_trans_back_hidden_menu.png": [
+      "MediaBrowser.Main.HiddenMenu.xml"
+    ],
+    "television_logo.png": [
+      "mytvpriorities.xml"
+    ],
+    "togglebutton-on-focusTV.png": [
+      "ALTERNATE mytvhomeServer.xml"
+    ],
+    "togglebutton-on-nofocusTV.png": [
+      "ALTERNATE mytvhomeServer.xml"
+    ],
+    "unlock.png": [
+      "myvideoTitle.xml"
+    ],
+    "unwatched_flag_big.png": [
+      "MediaBrowser.Details.xml",
+      "MediaBrowser.Main.Views.Thumb.xml",
+      "MediaBrowser.Main.Views.xml"
+    ],
+    "video-overlay.png": [
+      "mytvFullScreen.xml"
+    ]
+  },
+  "unknown_fonts": {},
+  "counts": {
+    "xml": 310,
+    "window_ids": 212,
+    "fonts": 16,
+    "unresolved_textures": 85,
+    "unknown_fonts": 0,
+    "blocking": 0,
+    "warnings": 101
+  }
+}

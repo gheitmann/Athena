@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<window>
+  <controls>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+      <animation effect="slide" time="250" end="800,0">WindowClose</animation>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <visible>control.isvisible(50)</visible>
+          <description>Games List</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <width>800</width>
+		  <posX>850</posX>
+		  <posY>250</posY>
+		  <height>400</height>
+          <playedColor>ffffffff</playedColor>
+          <playedColor2>ffffffff</playedColor2>
+          <textcolor>eaeaea</textcolor>
+          <textcolorNoFocus>ff666666</textcolorNoFocus>
+		  <textureHeight>50</textureHeight>
+		  <textXOff>-15</textXOff>
+          <textXOff2>550</textXOff2>
+          <textYOff2>2</textYOff2>
+          <textXOff3>2545</textXOff3>
+          <textYOff3>8</textYOff3>
+          <textalign3>right</textalign3>
+		  <font>font12</font>
+          <font3>font12</font3>
+          <scrollOffset>2</scrollOffset>
+          <spinCanFocus>yes</spinCanFocus>
+          <unfocusedAlpha>160</unfocusedAlpha>
+          <folderPrefix />
+          <folderSuffix />
+          <!-- group headers -->
+          <textcolor3>ff3E99D7</textcolor3>
+          <onleft>10</onleft>
+          <onright>10</onright>
+        </control>
+        <control>
+          <visible>control.isvisible(50)</visible>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <id>50</id>
+          <posX>110</posX>
+          <posY>360</posY>
+          <width>1770</width>
+          <height>750</height>
+          <spinPosX>-1200</spinPosX>
+          <spinPosY>832</spinPosY>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <onup>2</onup>
+          <ondown>2</ondown>
+          <frame>-</frame>
+          <frameFocus>-</frameFocus>
+          <itemWidth>240</itemWidth>
+          <itemHeight>600</itemHeight>
+          <textureWidth>250</textureWidth>
+          <textureHeight>361</textureHeight>
+          <thumbWidth>250</thumbWidth>
+          <thumbHeight>361</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <enableFocusZoom>no</enableFocusZoom>
+          <scrollOffset>5</scrollOffset>
+          <keepaspectratio>no</keepaspectratio>
+          <suffix>|</suffix>
+          <folderPrefix />
+          <folderSuffix />
+          <spinCanFocus>no</spinCanFocus>
+          <scrollbarBackground>bar_hor.png</scrollbarBackground>
+          <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+          <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+          <scrollbarYOff>480</scrollbarYOff>
+          <showScrollbar>yes</showScrollbar>
+          <thumbs mask="0014_mask.png">-</thumbs>
+          <thumbAnimation effect="zoom" start="100,100" end="150,150" time="200" tween="circle" ease="inout">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="150,150" end="100,100" time="200" tween="back" ease="inout">unfocus</thumbAnimation>
+		  <textcolorNoFocus>ff808080</textcolorNoFocus>
+		  <textcolour>ffffffff</textcolour>
+        </control>
+        <control>
+           <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <posX>120</posX>
+          <posY>225</posY>
+          <width>1850</width>
+          <height>850</height>
+          <textXOff>0</textXOff>
+					<textYOff>0</textYOff>
+					<frame>-</frame>
+					<frameFocus></frameFocus>
+					<frameNoFocus>-</frameNoFocus>
+					<textureMask></textureMask>
+					<keepaspectratio>yes</keepaspectratio>
+					<enableFocusZoom>no</enableFocusZoom>
+					<zoomXPixels>15</zoomXPixels>
+          <zoomYPixels>5</zoomYPixels>
+          <scrollOffset>1</scrollOffset>
+          <dimColor>80ffffff</dimColor>
+          <itemWidthBig>560</itemWidthBig>
+          <itemHeightBig>150</itemHeightBig>
+          <textureWidthBig>540</textureWidthBig>
+          <textureHeightBig>140</textureHeightBig>
+          <thumbWidthBig>545</thumbWidthBig>
+          <thumbHeightBig>135</thumbHeightBig>
+          <thumbPosXBig>0</thumbPosXBig>
+          <thumbPosYBig>0</thumbPosYBig>
+          <thumbZoom>no</thumbZoom>
+          <textXOff>0</textXOff>
+          <textYOff>0</textYOff>
+					<onright>2</onright>
+					<spinCanFocus>no</spinCanFocus>
+					<textcolorNoFocus>ff808080</textcolorNoFocus>
+		  <textcolour>ffffffff</textcolour>
+        </control>
+        <control>
+          <description>Cover Flow view</description>
+          <type>coverflow</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <posX>350</posX>
+          <posY>300</posY>
+          <width>1200</width>
+          <height>800</height>
+          <onup>2</onup>
+          <onleft>2</onleft>
+          <selectedCard>100</selectedCard>
+          <cardWidth>375</cardWidth>
+          <cardHeight>540</cardHeight>
+          <angle>70</angle>
+          <sideShift>300</sideShift>
+          <sideGap>100</sideGap>
+          <sideDepth>525</sideDepth>
+          <offsetY>0</offsetY>
+          <selectedOffsetY>0</selectedOffsetY>
+          <speed>8</speed>
+          <backgroundColor>ff444444</backgroundColor>
+          <backgroundHeight>150</backgroundHeight>
+          <backgroundWidth>2049</backgroundWidth>
+          <backgroundX>0</backgroundX>
+          <backgroundY>600</backgroundY>
+          <backgroundDiffuse>ffffffff</backgroundDiffuse>
+          <background>-</background>
+          <showBackground>yes</showBackground>
+          <foregroundHeight>1080</foregroundHeight>
+          <foregroundWidth>1920</foregroundWidth>
+          <foregroundX>0</foregroundX>
+          <foregroundY>0</foregroundY>
+          <foregroundDiffuse>ffffffff</foregroundDiffuse>
+          <foreground>-</foreground>
+          <showForeground>no</showForeground>
+          <showFrame>no</showFrame>
+          <frame>-</frame>
+          <frameFocus>-</frameFocus>
+          <frameWidth>375</frameWidth>
+          <frameHeight>540</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+          <folderPrefix>[</folderPrefix>
+          <folderSuffix>]</folderSuffix>
+          <font1>font13</font1>
+          <font2>font10</font2>
+          <label1></label1>
+          <label2></label2>
+          <textColor>FF808080</textColor>
+		  <textcolorNoFocus>ff666666</textcolorNoFocus>
+          <remoteColor>ff666666</remoteColor>
+          <playedColor>ff666666</playedColor>
+          <downloadColor>ff6FAFE1</downloadColor>
+          <selectedColor>ff808080</selectedColor>
+          <!--<shadowAngle>45</shadowAngle>
+          <shadowDistance>0</shadowDistance>
+          <shadowColor>FF000000</shadowColor>-->
+          <label1YOff>637</label1YOff>
+          <label2YOff>675</label2YOff>
+          <pageSize>5</pageSize>
+          <keepaspectratio>no</keepaspectratio>
+          <scrollbarBackground>bar_hor.png</scrollbarBackground>
+          <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+          <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+          <scrollbarYOff>577</scrollbarYOff>
+          <showScrollbar>yes</showScrollbar>
+		  <cards mask="0014_mask.png"></cards>
+          <folderPrefix />
+          <folderSuffix />
+          <subitems>
+            <subitem>
+              <![CDATA[                 
+              <controls>
+                  <control>
+                    <description>background</description>
+                    <type>image</type>
+                    <posX>0</posX>
+                    <posY>0</posY>
+                    <width>300</width>
+                    <height>360</height>
+                    <texture flipY="yes" diffuse="Thumb_Mask.png" mask="videothumbmask.png">#Emulators2.CurrentItem.backcoverpath</texture>
+                    <keepaspectratio>yes</keepaspectratio>
+                    <valign>bottom</valign>
+                  </control>                  
+                </controls>
+                ]]>
+            </subitem>
+          </subitems>
+        </control>
+      </control>
+    </control>        
+  </controls>
+</window>

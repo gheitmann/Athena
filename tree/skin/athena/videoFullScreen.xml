@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2005</id>
+  <defaultcontrol>13</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>false</disabletopbar>
+  <controls>
+    <control>
+      <description>background image (not used!)</description>
+      <type>image</type>
+      <id>105</id>
+      <posX>3270</posX>
+      <posY>942</posY>
+      <width>1500</width>
+      <height>133</height>
+      <texture></texture>
+      <colordiffuse>dd1a2e55</colordiffuse>
+      <visible>window.ispauseosdvisible|player.rewinding|player.forwarding</visible>
+    </control>
+	
+	<control>
+      <description>TVSeries ClearArt</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1592</posX>
+      <posY>725</posY>
+	  <align>right</align>
+      <width>329</width>
+      <height>175</height>
+      <texture>#TVSeries.Play.ClearArt</texture>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+    <control>
+      <description>bar image</description>
+      <type>image</type>
+      <id>111</id>
+      <posX>0</posX>
+      <posY>900</posY>
+      <height>185</height>
+      <width>1920</width>
+      <texture>osblack.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>!window.isosdvisible+[window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)]</visible>
+    </control>
+	
+	
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>130</id>
+      <posX>1530</posX>
+      <posY>875</posY>
+      <height>135</height>
+      <texture></texture>
+      <visible>control.isVisible(111)</visible>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+	
+	<control>
+      <description>Time BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1560</posX>
+      <posY>875</posY>
+      <width>216</width>
+      <height>52</height>
+      <texture>-</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <visible>control.isVisible(111)</visible>
+    </control>
+    <control>
+      <description>Time Info</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1880</posX>
+      <posY>1000</posY>
+      <label>#time</label>
+      <align>right</align>
+      <font>fontL1</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+    <control>
+      <description>movie title</description>
+      <type>label</type>
+      <id>120</id>
+      <posX>180</posX>
+      <posY>920</posY>
+      <width>1108</width>
+      <label>#Play.Current.Title</label>
+      <align>left</align>
+      <font>fontL2</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+	<control>
+      <description>movie info</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>180</posX>
+      <posY>1020</posY>
+      <width>1000</width>
+      <label>#Play.Current.VideoResolution | #Play.Current.AudioChannels | #Play.Current.Genre</label>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+	<control>
+      <description>Actual Program Info</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>180</posX>
+      <posY>975</posY>
+      <width>1420</width>
+      <label>#Play.Current.Plot</label>
+      <align>left</align>
+      <font>font11</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+    <control>
+      <description>progress bar background</description>
+      <type>image</type>
+      <id>102</id>
+      <posX>322</posX>
+      <posY>987</posY>
+      <width>1111</width>
+      <height>31</height>
+      <texture></texture>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+	    <control>
+      <description>Start Time Info</description>
+      <type>label</type>
+      <id>101</id>
+      <label></label>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+    <control>
+      <description>Remaining time</description>
+      <type>label</type>
+      <id>102</id>
+      <posX>1100</posX>
+      <posY>550</posY>
+      <label>Finishes in #currentremaining</label>
+      <align>right</align>
+      <font>fontL1</font>
+      <textcolor>eaeaea</textcolor>
+      <visible>control.isVisible(111)+!control.isVisible(10)+!control.isVisible(11)+!control.isVisible(12)</visible>
+    </control>
+	
+	<!--
+	<control>
+      <description>Rotating Movie disc</description>
+      <type>image</type>
+      <id>69674</id>
+      <posX>30</posX>
+      <posY>835</posY>
+      <height>185</height>
+      <texture>..\..\..\thumbs\MovingPictures\DVDArt\FullSize\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	  <visible>control.isVisible(111)+!control.hasthumb(79674)</visible>
+	  <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+	
+	<control>
+      <description>Rotating Movie disc</description>
+      <type>image</type>
+      <id>79674</id>
+      <posX>30</posX>
+      <posY>835</posY>
+      <height>185</height>
+      <texture>#MovingPictures.DVDArt\#(string.trim(#imdbnumber)).png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+	  <visible>control.isVisible(111)+!control.hasthumb(69674)</visible>
+	  <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  -->
+		
+	<control>
+      <description>playing thumb</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>900</posY>
+      <width>130</width>
+      <height>185</height>
+      <texture>#Play.Current.Thumb</texture>
+	  <keepaspectratio>no</keepaspectratio>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	
+	
+	<control>
+      <description>Progress Bar</description>
+      <type>progress</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>1070</posY>
+      <width>1920</width>
+      <offset>0</offset>
+      <height>17</height>
+      <innerheight>17</innerheight>
+      <lefttexture></lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture><!--osd_progress_right.png--></righttexture>
+      <label>#percentage</label>
+      <visible>control.isVisible(111)</visible>
+    </control>
+	<import>common.play.xml</import>
+    <control>
+      <description>Progress Bar</description>
+      <type>tvprogress</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>1070</posY>
+      <width>1920</width>
+      <height>17</height>
+      <toptexture>osd_progress_indicator.png</toptexture>
+      <TextureOffsetY>23</TextureOffsetY>
+      <lefttexture></lefttexture>
+      <fillbgxoff>-3</fillbgxoff>
+      <fillbgyoff>0</fillbgyoff>
+      <filltexture1>osd_progress_mid.png</filltexture1>
+      <filltexture2>osd_progress_mid.png</filltexture2>
+      <filltexture3>osd_progress_mid_orange.png</filltexture3>
+      <markertexture>osd_progress_mid_orange.png</markertexture>
+      <fillheight>17</fillheight>
+      <label>#percentage</label>
+      <labelmarkerstarts>#jumppoints</labelmarkerstarts>
+      <labelmarkerends>#chapters</labelmarkerends>
+      <visible>control.isVisible(111)</visible>
+    </control>
+
+  </controls>
+</window>

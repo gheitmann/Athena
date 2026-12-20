@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<window>	
+	<controls>
+	
+	<control>
+      <description>focus btn</description>
+      <type>button</type>
+      <id>6000</id>
+      <label></label>
+      <onup>6</onup>
+      <ondown>6000</ondown>
+      <onright>6000</onright>
+      <onleft>6</onleft>
+      <posX>380</posX>
+      <posY>415</posY>
+      <width>350</width>
+      <height>350</height>
+      <textcolor>ffffffff</textcolor>
+      <font>font11</font>
+      <textYOff>0</textYOff>
+      <textXOff>0</textXOff>
+      <textalign>center</textalign>
+      <textcolorNoFocus>5fffffff</textcolorNoFocus>
+	  <textureFocus></textureFocus>
+	  <textureNoFocus></textureNoFocus>
+      <visible allowhiddenfocus="true">control.hasfocus(6000)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+	  <animation effect="zoom" end="105,105" center="0,0" time="200">Focus</animation>
+		<animation effect="zoom" end="95,95" center="0,0" time="200">UnFocus</animation>
+    </control>
+	
+    <!-- Media logos [Details View] -->
+    <control>
+      <description>Logos group</description>
+      <type>group</type>
+      <visible><!--!control.isvisible(50)+!control.isvisible(51)-->control.isVisible(6)|control.isVisible(6000)</visible>
+	  <animation effect="fade" time="250" delay="0">WindowClose</animation>
+
+	  <!--
+      <control>
+        <description>Video Resolution</description>
+        <type>image</type>
+        <id>0</id>
+		<posX>680</posX>
+		<posY>890</posY>
+        <height>60</height>
+        <width>120</width>
+        <keepaspectratio>no</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.videoresolution.png</texture>
+      </control>
+	  -->
+	  <!--
+	  <control>
+        <description>Subtitles</description>
+        <type>image</type>
+        <id>0</id>
+		<posX>862</posX>
+		<posY>825</posY>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.Subtitles.png</texture>
+		<animation effect="fade" time="250" delay="0">WindowClose</animation>
+	  <animation effect="slide" end="-750,0" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+	  <animation effect="slide" end="100,0" delay="150" time="150" condition="control.hasfocus(6000)">Conditional</animation>
+      </control>
+-->
+	  
+    </control>
+	
+	<!-- Media logos [Details View] -->
+    <control>
+      <description>Logos group</description>
+      <type>group</type>
+      <visible><!--!control.isvisible(50)+!control.isvisible(51)-->control.isvisible(6000)</visible>
+	  <animation effect="fade" time="250" delay="0">WindowClose</animation>	 
+	  <!--
+      <control>
+        <description>Video Codec</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.videocodec.png</texture>
+      </control>
+      <control>
+        <description>Video Aspect Ratio</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+      </control>
+      <control>
+        <description>Audio Codec</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.audiocodec.png</texture>
+      </control>
+      <control>
+        <description>Audio Channels</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.audiochannels.png</texture>
+      </control>
+	  -->  
+      
+	  <!--
+      <control>
+        <description>Certification</description>
+        <type>image</type>
+        <id>0</id>
+		<posX>710</posX>
+        <posY>550</posY>
+        <height>65</height>
+        <width>115</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.SelectedMovie.certification.png</texture>
+		<animation effect="rotate" delay="0" end="90" time="0" loop="false" condition="true">Conditional</animation>
+      </control>
+	  -->
+    </control>
+		
+		<!-- Media logos [List] -->
+    <control>
+      <description>Logos group</description>
+      <type>group</type>
+      <posX>585</posX>
+      <posY>950</posY>
+      <layout>StackLayout(15, Horizontal, true)</layout>
+      <visible>!facadeview.list+!control.isvisible(51)+!control.isvisible(6)+!facadeview.smallicons+!facadeview.largeicons+!facadeview.filmstrip+!facadeview.coverflow</visible>
+	  <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <control>
+        <description>Video Codec</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.videocodec.png</texture>
+      </control>
+      <control>
+        <description>Video Resolution</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.videoresolution.png</texture>
+      </control>
+      <control>
+        <description>Video Aspect Ratio</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+      </control>
+      <control>
+        <description>Audio Codec</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.audiocodec.png</texture>
+      </control>
+      <control>
+        <description>Audio Channels</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.audiochannels.png</texture>
+      </control>
+      <control>
+        <description>Subtitles</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.LocalMedia.Subtitles.png</texture>
+      </control>
+      <control>
+        <description>Certification</description>
+        <type>image</type>
+        <id>0</id>
+        <height>55</height>
+        <width>85</width>
+        <keepaspectratio>yes</keepaspectratio>
+        <texture>Logos\#MovingPictures.SelectedMovie.certification.png</texture>
+      </control>
+    </control>
+		
+	</controls>
+</window>

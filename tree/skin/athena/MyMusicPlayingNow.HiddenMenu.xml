@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--            :: HIDDEN MENU ::            -->
+<window>
+	<controls>
+                <control>
+                        <id>1701</id>
+                        <description>dummy button</description>
+                        <label>Dummy</label>
+                        <type>button</type>
+                        <posX>30</posX>
+                        <posY>-150</posY>
+                        <width>90</width>
+                        <height>36</height>
+                        <onright>1141</onright>
+                        <onleft>1141</onleft>
+                        <onup>1701</onup>
+                        <ondown>1701</ondown>
+                        <visible allowhiddenfocus="true">![Control.HasFocus(1141)|Control.HasFocus(1142)|Control.HasFocus(1143)|Control.HasFocus(1144)]</visible>
+                </control>
+		<control>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>45</width>
+			<height>525</height>
+			<texture>Action_nofocus.png</texture>
+			<colorDiffuse>fffffffff</colorDiffuse>			
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+		  <type>actiongroup</type>
+		  <description>action menu</description>
+		  <defaultcontrol>1141</defaultcontrol>
+		  <onexit>1701</onexit>
+		  <buttonX>0</buttonX>
+		  <buttonY>0</buttonY>
+		  <buttonwidth>45</buttonwidth>
+                  <buttonheight>525</buttonheight>
+                  <textureFocus>-</textureFocus>
+                  <textureNoFocus>Action_nofocus.png</textureNoFocus>
+		  <width>412</width>
+		  <height>1080</height>
+		  <dimColor>00ffffff</dimColor>
+                        <control>
+                                <type>image</type>
+                                <id>0</id>
+                                <width>1920</width>
+                                <height>1080</height>
+                                <texture>black.png</texture>
+                                <colordiffuse>201e90ff</colordiffuse>
+                        </control>  
+			<control>
+				<type>image</type>
+				<posX>39</posX>
+				<posY>117</posY>
+				<width>480</width>
+				<height>886</height>
+				<texture>Backslide.png</texture>
+				<colorDiffuse>fffffffff</colorDiffuse>
+				<visible>!Control.HasFocus(1701)</visible>
+				<animation effect="slide" time="70" start="-450,0" reversible="false">visible</animation>
+				<animation effect="slide" time="70" end="-450,0" reversible="false">hidden</animation>
+			</control>
+			<control>
+				<description>group element</description>
+				<type>group</type>
+				<animation effect="slide" time="70" start="-450,0" reversible="false">visible</animation>
+				<animation effect="slide" time="70" end="-450,0" reversible="false">hidden</animation>
+				<visible>!Control.HasFocus(1701)</visible>   			
+				<control>
+					<description>button group</description>
+					<type>group</type>
+					<animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+					<animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+					<posX>75</posX>
+					<posY>181</posY>					
+					<layout>StackLayout</layout>
+					<visible>!Control.HasFocus(1701)</visible>
+					<control>
+						<description>Current Playlist Button</description>
+						<type>button</type>
+						<id>1141</id>
+						<label>4555</label>
+                                                <hyperlink>500</hyperlink>
+						<onright>1701</onright>
+                                                <onleft>1701</onleft>                                                 
+						<onup>17</onup>
+						<ondown>1142</ondown>
+					</control>                                        
+					<control>
+						<description>My Music</description>
+						<type>button</type>
+						<id>1142</id>
+						<label>My Music</label>
+                                                <hyperlink>504</hyperlink> 
+						<onright>1701</onright>
+                                                <onleft>1701</onleft>                                                
+						<onup>1141</onup>
+						<ondown>1143</ondown>
+                                                <visible>plugin.isenabled(My Lyrics)</visible>
+					</control>
+                                        <control>
+						<description>Lyrics Button</description>
+						<type>button</type>
+						<id>1143</id>
+						<label>Lyrics</label>
+                                                <hyperlink>90478</hyperlink>					
+						<onright>1701</onright>
+                                                <onleft>1701</onleft>                                                
+						<onup>1142</onup>
+						<ondown>1144</ondown>
+                                                <visible>plugin.isenabled(My Lyrics)</visible>
+					</control>		
+					<control>
+						<description>Global Search Music Button</description>
+						<type>button</type>
+						<id>1144</id>
+						<label>Search Music</label>
+						<onright>1701</onright>
+                                                <onleft>1701</onleft>                                                
+						<onup>1143</onup>
+						<ondown>1141</ondown>
+                                                <hyperlink>30885</hyperlink>
+                                                <visible>plugin.isenabled(Search music)</visible>
+					</control>							
+				</control>				
+		      </control>
+		</control>
+	</controls>
+</window>
