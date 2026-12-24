@@ -8,11 +8,28 @@ and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Athena-1.1.0.999-MP139.mpe1`, 42,109,087 bytes, 1,568 files |
+| Package | `Athena-1.1.1.0-MP139.mpe1`, 55,055,088 bytes, 2,019 files |
 | Extension GUID | `19421e6a-7963-4535-87c6-86496c6d1a92` |
-| SHA-256 | `e4c033a30455a880b4b5d7f309cba73c4e5dd4c18c5b182b87568b4d83de3d28` |
-| Static audit | 310 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 85 unresolved textures are plugin-provided |
-| Client test | x64 and x86: `Main: Skin is athena using theme Skin default`; Basic Home renders; baseline-only log messages |
+| SHA-256 | `66cfc809b431184be1e961bbc64dc4aed1466abfa167043a015ecf6051497a44` |
+| Client test | x64 and x86: `Main: Skin is athena using theme Skin default`; Basic Home renders; baseline-only log messages; plugin sweep 56/56 windows open, 0 skin errors |
+
+## Skin ownership of plugin layouts
+
+Since version 1.1.1.0 the package ships the plugin layouts and media the skin
+owns: 451 files that plugin packages used to install into the Athena skin
+folder (VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MyFilms,
+MySports, Trakt, MyHexxagon, MyVideoImporter, MP-TVSeries, MovingPictures and
+37 more plugins), including the WorldPlaces layouts. `movingpictures.xml` and
+`TVSeries.xml` carry the plugins' invisible compatibility stub controls; the
+rest of those layouts is unchanged. 75 pre-existing Athena layouts that differ
+from the plugin copies stay as they are (62 different, 4 binary, 7
+controls-superset, 2 stubs-only).
+
+Verified in the MediaPortal 1.39 x64 and x86 portable clients with the skin
+package alone: 56/56 plugin windows open, 0 skin errors. Open: the older Athena
+layouts of MPEIPlugin (`myextensions2.xml`) and ShowTimes (`ShowTimesGUI.xml`)
+do not define every control the current plugin builds look up; those plugin
+packages keep their own layouts until the Athena layouts are updated.
 
 ## Port changes
 
@@ -28,6 +45,6 @@ and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Athena-1.1.0.999-MP139.mpe1`, then select **athena** in the skin settings.
+`Athena-1.1.1.0-MP139.mpe1`, then select **athena** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

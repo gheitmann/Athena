@@ -824,5 +824,51 @@
       <keepaspectratio>yes</keepaspectratio>
     </control>
 	<import>TVSeries.overlay.xml</import>
-  </controls>
+  
+    <control>
+      <description>compatibility stub: loadingImage</description>
+      <type>image</type>
+      <id>526</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    
+    <control>
+      <description>compatibility stub: m_Logos_Image</description>
+      <type>image</type>
+      <id>66</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: FanartBackground</description>
+      <type>image</type>
+      <id>524</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: FanartBackground2</description>
+      <type>image</type>
+      <id>525</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    </controls>
 </window>
