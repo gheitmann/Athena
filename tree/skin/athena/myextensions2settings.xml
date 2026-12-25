@@ -120,5 +120,16 @@
       <font>font11</font>
       <label>#MPE.Selection.Description</label>
     </control>
+    <control>
+      <description>compatibility stub: btnDefaults</description>
+      <type>button</type>
+      <id>3</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
   </controls>
 </window>

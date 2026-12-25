@@ -8,7 +8,7 @@ and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Athena-1.1.1.0-MP139.mpe1`, 55,055,088 bytes, 2,019 files |
+| Package | `Athena-1.1.2.0-MP139.mpe1`, 55,055,088 bytes, 2,019 files |
 | Extension GUID | `19421e6a-7963-4535-87c6-86496c6d1a92` |
 | SHA-256 | `66cfc809b431184be1e961bbc64dc4aed1466abfa167043a015ecf6051497a44` |
 | Client test | x64 and x86: `Main: Skin is athena using theme Skin default`; Basic Home renders; baseline-only log messages; plugin sweep 56/56 windows open, 0 skin errors |
@@ -45,6 +45,10 @@ packages keep their own layouts until the Athena layouts are updated.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Athena-1.1.1.0-MP139.mpe1`, then select **athena** in the skin settings.
+`Athena-1.1.2.0-MP139.mpe1`, then select **athena** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
+
+## Changes
+
+- 1.1.2.0: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
