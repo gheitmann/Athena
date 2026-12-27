@@ -82,3 +82,11 @@ Package 1.1.6.0 rebuilt with the replaced layout member(s); bytes otherwise iden
 Round-2 plugin layout fixes for MediaPortal 1.39: `hbar1.png`, `hiddenmenu_tab_up.png`, `music_logo.png`. Control types in the plugin-owned [SkinControl] layouts match the classes the plugins cast to, missing textures are shipped by the skin, SleepControl (window 3360) and HTPCInfoSummary carry the controls the plugins bind.
 
 Package 1.1.7.0 rebuilt with the replaced/added payload members; bytes otherwise identical to the previous package. Retested in both portable clients after the round-2 fixes; see mp-tools/final-verification for the per-case evidence.
+
+## MediaPortal 1.39 REVIEW baseline fixes (1.1.8.1)
+
+MediaPortal 1.39 skin layout fix.
+
+* Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
+* Package 1.1.8.1 rebuilt with the added payload member; all other bytes unchanged.
+* Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
