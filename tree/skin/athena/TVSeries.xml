@@ -50,7 +50,7 @@
 	<control>
 		  <description>series title</description>
 		  <type>label</type>
-		  <id>0</id>
+		  <id>50</id>
 		  <posX>0</posX>
 		  <posY>930</posY>
 		  <width>1920</width>
