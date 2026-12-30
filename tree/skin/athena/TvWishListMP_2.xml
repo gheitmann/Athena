@@ -31,7 +31,7 @@
       <textureNoFocus>Action_nofocus.png</textureNoFocus>
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <width>1920</width>
         <height>1080</height>
         <texture>white.png</texture>
@@ -174,7 +174,7 @@
       <posY>744</posY>
       <width>234</width>
       <height>234</height>
-      <texture>TvWishList.Icon.png</texture>
+      textureTvWishList.Icon.pngTvWishList.Icon.png
     </control>
     <control>
       <id>22</id>

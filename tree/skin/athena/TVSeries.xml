@@ -65,7 +65,7 @@
 		<!--
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1866</posX>
       <posY>45</posY>
       <label>#currentmodule | #TVSeries.SimpleCurrentView</label>
@@ -76,7 +76,7 @@
     <control>
       <description>Number of Files Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1866</posX>
       <posY>18</posY>
       <label>#selectedindex/#itemcount</label>
@@ -91,7 +91,7 @@
     <!--<control>
       <description>Selected item Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>142</posY>
       <width>1920</width>
@@ -118,7 +118,7 @@
     <!--<control>
 			<description>Series Rating</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>247</posY>
       <width>453</width>
@@ -138,7 +138,7 @@
     <control>
       <description>Series Text Rating/Votes Value</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>241</posY>
       <label>#TVSeries.Series.DataPanelLine41Value #(string.format('({0} {1}{2})',L(205),'#TVSeries.Series.RatingCount',iif(eq(#TVSeries.Series.myRating,''),'',', #TVSeries.Translation.Rated.Label: #TVSeries.Series.myRating')))</label>
@@ -393,7 +393,7 @@
     <!--<control>
       <description>Separator Line</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>690</posY>
       <width>750</width>
@@ -512,7 +512,7 @@
     </control>
 	<control>
       <description>Series watched/unwatched logo</description>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1435</posX>
       <posY>1035</posY>
@@ -523,7 +523,7 @@
     </control>
 	<control>
       <description>Series watched/unwatched logo</description>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1630</posX>
       <posY>1035</posY>
@@ -560,7 +560,7 @@
     </control>
 	<control>
       <description>Season episodes logo</description>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1455</posX>
       <posY>1035</posY>
@@ -571,7 +571,7 @@
     </control>
 	<control>
       <description>Season watched logo</description>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1620</posX>
       <posY>1035</posY>
@@ -629,7 +629,7 @@
     </control>
 	<control>
       <description>Series watched/unwatched logo coverflow</description>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1455</posX>
       <posY>1035</posY>
@@ -640,7 +640,7 @@
     </control>
 	<control>
       <description>Series watched/unwatched logo coverflow</description>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>1650</posX>
       <posY>1035</posY>
@@ -657,7 +657,7 @@
 		<control>
 			<description>Episode Rating</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>780</posX>
       <posY>635</posY>
       <width>453</width>
@@ -677,7 +677,7 @@
     <control>
       <description>Episode Text Rating/Votes Value</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>800</posX>
       <posY>665</posY>
       <label>#TVSeries.Episode.DataPanelLine31Value</label>
@@ -704,7 +704,7 @@
 		<control>
       <description>Episode Guest Stars txt</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>800</posX>
       <posY>710</posY>
       <label>#TVSeries.Translation.GuestStars.Label:</label>
@@ -851,7 +851,7 @@
     <control>
       <description>compatibility stub: FanartBackground</description>
       <type>image</type>
-      <id>524</id>
+      <id>0</id>
       <posX>-10</posX>
       <posY>-10</posY>
       <width>1</width>
@@ -862,7 +862,7 @@
     <control>
       <description>compatibility stub: FanartBackground2</description>
       <type>image</type>
-      <id>525</id>
+      <id>0</id>
       <posX>-10</posX>
       <posY>-10</posY>
       <width>1</width>
