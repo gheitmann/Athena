@@ -1,5 +1,13 @@
 # Athena for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/oneportal
+- Original author(s): wizard123
+- Licence: GNU GPL (stated in the original package notice).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Athena** skin (1.1.0.0 by wizard123) to MediaPortal 1.39,
 x86 and x64. Athena is a clean native 1920x1080 skin with fanart, custom fonts
 and plugin window skins.
