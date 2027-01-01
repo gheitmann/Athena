@@ -16,9 +16,9 @@ and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Athena-1.1.2.0-MP139.mpe1`, 55,055,088 bytes, 2,019 files |
+| Package | `Athena-1.1.8.1-MP139.mpe1`, 55,056,692 bytes, 2,023 files |
 | Extension GUID | `19421e6a-7963-4535-87c6-86496c6d1a92` |
-| SHA-256 | `66cfc809b431184be1e961bbc64dc4aed1466abfa167043a015ecf6051497a44` |
+| SHA-256 | `5ffbf6c025ba3ab39d83f7e2e9fe2605fa87fd86d821ced8b7a5a5cdc4a6f2a3` |
 | Client test | x64 and x86: `Main: Skin is athena using theme Skin default`; Basic Home renders; baseline-only log messages; plugin sweep 56/56 windows open, 0 skin errors |
 
 ## Skin ownership of plugin layouts
